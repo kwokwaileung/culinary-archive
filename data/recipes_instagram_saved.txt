@@ -1,0 +1,677 @@
+IG 儲存食譜分類整理（2027-01-02 加入，最新在前）
+帳號 chef_will.leung。Saved 共370，讀到327個不重複post；以下收錄食譜相關316個（烹飪61、甜品烘焙98、中式25、日式10、分子27、廚房技巧34、擺盤靈感44、有趣17），健身5同未分類非食譜6唔入。最新2個詳細版喺最頂，分類清單入面重複出現係同一post。Caption有份量/溫度嘅已抽出；無份量標明未補作，唔係完整食譜要睇返原片連結。Duck Ballotine試菜份量係Muse試菜，唔係原片。
+================================================================
+
+## 最新儲存 2 個（Leung 2027-01-02 新存）
+
+### 1. Duck Ballotine 鴨胸捲鴨肉／雞慕斯（@monika_cubela）
+- 連結：https://www.instagram.com/reel/DhVstZlsYId/
+- 分類：烹飪食譜（今次由未分類加入）
+- 原片做法（有講）：全鴨去骨，鴨皮連鴨胸攤平，唧入 farce（留言作者確認 chicken farce 雞慕斯，綠色香草碎），捲緊，保鮮紙包、繩紮、錫紙包；無 sous vide，用爐頭浸煮 poach 30 分鐘，中心到 55°C/131F 取出，冰水 shock，完全冷卻後拆包，熱鑊牛油蒜頭煎香至金黃，切片見粉紅鴨肉包 creamy 香草餡，配火箭菜、深色汁、油。
+- 原片份量：**無俾**（farce 配方、鹽、時間以外溫度無）。以下係 Muse 試菜份量，唔係原片：
+  - 試菜 4 份：鴨胸連皮 2 件約 500g（或全鴨去骨攤平）；雞慕斯：雞胸肉 200g、鹽 3g、冰蛋白 30g、凍忌廉 80g、白胡椒 0.5g、切碎香草（番茉/細香蔥）8g、檸檬皮 1g。雞肉加鹽打至黏，逐少加蛋白忌廉保持 <8°C，拌香草。
+  - 鴨肉內面薄鹽 0.8%，唧慕斯約 8mm 厚，捲緊保鮮紙+錫紙，浸煮水溫約 65-70°C 至中心 55°C（原片約30分鐘，視粗幼），冰水急冷，雪櫃定型至少2小時；出餐前拆包印乾，皮面熱鑊煎脆，靜置5分鐘切片。
+  - 安全提示：55°C 係原片粉紅效果，禽肉低溫要確保新鮮、冷鏈同即食，唔好久放。
+
+### 2. Norwegian Salmon Mi-Cuit with Prawn Roulade（@arvindjeyaratnam）
+- 連結：https://www.instagram.com/reel/DhC1TAfo5Rz/
+- 分類：烹飪食譜（已在內）
+- 內容：挪威三文魚半熟 mi-cuit 配蝦 roulade，半乾番茄、鹽漬檸檬、蒔蘿收尾；片中只展示 24 件整齊成品，無講話、無字幕、無份量/溫度。屬擺盤/成品參考，唔係完整食譜，唔補作原片份量。
+
+註：2027-01-01 已整理入 GitHub 甜品嘅焦糖脆殼泡芙、黑芝麻戚風蛋糕唔係今次最新2個，避免重複混淆。
+
+## 烹飪食譜（61）
+
+1. **Duck ballotine. Check comment for note.** — @monika_cubela https://www.instagram.com/reel/DhVstZlsYId/
+   - caption 無份量，做法要睇片，未補作。
+2. **Norwegian Salmon Mi Cuit with Prawn Roulade finish with Semi Dried Tomato, Preserved Lemon** — @arvindjeyaratnam https://www.instagram.com/reel/DhC1TAfo5Rz/
+   - 內容：A short video showcases a tray of neatly arranged Norwegian Salmon Mi Cuit with Prawn Roulade, highlighting precise food styling and culinary craftsmanship without any speech or controversial content.
+3. **A French classic, built around deep, rich flavours. Our chicken liver parfait is prepared ** — @lapalomberestaurant https://www.instagram.com/reel/DfU8ZnbOVqR/
+   - 內容：A chef at La Palombe demonstrates a professional step-by-step tutorial for making chicken liver parfait with Calvados jelly, showing ingredients, blending, straining, baking in a bain-marie, chilling, portioning, and fin
+4. **One of our favourite potato dishes, crispy on the outside and soft within - perfect with s** — @fallowchefs https://www.instagram.com/reel/Dd8vAd7o7zW/
+   - 內容：A professional chef demonstrates how to make pomme paillasson — a large, ultra-crispy-on-the-outside, soft-inside potato cake combining rosti and hash brown techniques using beef fat infused with garlic, thyme and rosema
+5. **A Classic. Chicken Liver Parfait with Calvados Jelly. I absolutely love these OG Recipes. ** — @culinaireinspiratie https://www.instagram.com/reel/Ddf5grasW92/
+   - 內容：A professional chef demonstrates step-by-step how to make chicken liver parfait with Calvados jelly in a restaurant kitchen.
+6. **A parmesan savory vulcanet. Available on our Gronda App profile, along with three sweet ve** — @vakuum_by_martin_lippo https://www.instagram.com/reel/DcamjOBR35n/
+   - 內容：A professional chef demonstrates how to make a savory Parmesan lava cake with a molten center, explaining its 2003 origin at his Barcelona restaurant and directing viewers to the Gronda App for the full recipe.
+7. **Mackerel and gin** — @monika_cubela https://www.instagram.com/reel/Db4DvvwsGbe/
+   - 內容：A chef demonstrates how to prepare mackerel cured with gin, from filleting the raw fish to plating the finished slices, explaining that the oily fish pairs with gin's botanicals.
+8. **l’élégance de la Tartine ……! pour la petite finale et finale de la @fifaworldcup #coupedum** — @christianlesquer https://www.instagram.com/reel/Da8DPb3NH5P/
+   - 內容：A professional chef demonstrates an elegant, multi-step gourmet tartine preparation — confiting egg yolks, crisping wagyu, toasting seeded bread, and layering with cheese, avocado cream, and greens — presented as a celeb
+9. **Spicy Tuna Beignets. Recipe and video up on Sunday 🔪😍 - This one started as a bit of an ex** — @notorious_foodie https://www.instagram.com/p/DagEJGhjnS_/
+   - 內容：A short-form cooking carousel demonstrates making ultra-light potato beignets fried to puffy pillows and topping them with spicy diced akami/chutoro tuna tartare, presented as a gourmet two-bite appetizer teaser.
+10. **Get the Recipe on @gronda Find the link in the bio. Discover the art of fusion cuisine wit** — @gronda https://www.instagram.com/reel/DP6v7_jjZ8J/
+   - 內容：A professional cooking reel demonstrates how to make light, crispy fried beignets filled with octopus, showing the full process from batter mixing to deep-frying and plating.
+11. **Get the Recipe on @gronda Find the link in the bio. Indulge in this stunning honeycomb pas** — @gronda https://www.instagram.com/reel/DNTYVf7NHM6/
+   - 內容：A short-form cooking video demonstrates making a cylindrical honeycomb pasta cake with guanciale cream sauce, seared until golden, then plated with shaved truffle, prosciutto, and thyme, promoting the Gronda recipe app.
+12. **Chilly Emulsion 🌶️🌶️⭐️ Save and use it . . . . #fypシ #love #chef #reels #kitchen #cheflife** — @konstantinos_kvasilava https://www.instagram.com/reel/DMqBoSasw5T/
+   - 內容：A chef demonstrates how to make a 'chilly emulsion' — a spicy chili-infused sauce made by frying aromatics in sunflower oil, straining the oil, then blending it with egg whites, vinegar, salt and ice into a creamy piped 
+13. **Get the Recipe on @gronda Find the link in the bio. Through a careful process of gentle co** — @gronda https://www.instagram.com/reel/DMlCKNeNgxM/
+   - 內容：A short-form cooking video demonstrates how to transform fresh kiwi slices into translucent, glass-like crisps through sugar infusion and low-temperature dehydration.
+14. **How to make - Stack on Sardines with Shiso Green Leaves🌿✨@koppertcress @ericmiete @ctmedia** — @chefstalk https://www.instagram.com/reel/DLOx3c8IpkQ/
+   - 內容：The post showcases a branded sardine stack with shiso (Sansho) leaves, highlighting Koppert Cress products in a polished culinary presentation.
+15. **안녕하세요. 고르도의 이준호 입니다. 오늘은 브로콜리 퓨레 입니다. 브로콜리 퓨레가 생각 보다 맛있습니다. 정말 쉬우니 한번 사용해 보세요. 수프, 파스타, 셀러** — @dirtykoreann https://www.instagram.com/reel/DLJyrs7xNOP/
+   - caption 有份量/溫度：올리브오일 100ml
+16. **Blue Cheese Fritter 🧀 Get the Recipe on @gronda Find the link in the bio. The distinct fla** — @gronda https://www.instagram.com/reel/DK2WpoXtfJt/
+   - 內容：Gronda uses this post to spotlight a chef‑won, luxury Blue Cheese Fritter recipe and funnel viewers to the full instructions in their bio.
+17. **Join me in making a simple Parmesan Tuille. Find the complete Recipe below ⬇️ Parmesan Tui** — @martinculinary https://www.instagram.com/reel/DKmZabPisFl/
+   - caption 有份量/溫度：50g flour；50g butter；50g egg white；40g parmesan cheese；3. Bake at 170°C for 5 minutes.
+18. **Fish Crust 🐟 Get the Recipe on @gronda Find the link in the bio. 🧑‍🍳 Chefs: @mile_pupovac ** — @gronda https://www.instagram.com/reel/DKPr4Zet1mY/
+   - 內容：A professional cooking tutorial demonstrates three chef-level techniques to transform fish skin—an herb-Parmesan crust, a potato-string wrap, and thinly sliced vegetable scales—while promoting the Gronda app for full rec
+19. **#THEBESTCHEF🇩🇰 PART 3 Do you want to experience The Best Chef in the world @rasmusmunkalch** — @thebestchefawards https://www.instagram.com/p/DKNHjWbII1J/
+   - caption 無份量，做法要睇片，未補作。
+20. **Egg Yolk Croquettes 🥚✨️ 🚀 Recently, I had the privilege of working as a Private Chef for a** — @gourmet_mentor https://www.instagram.com/reel/DHyFkUMoW75/
+   - 內容：The post demonstrates a luxury egg yolk croquette recipe while using a free 7‑day private‑chef menu giveaway to attract high‑end cooking enthusiasts.
+21. **フライパン頑張ってカットした💪笑 撮れた映像は今から頑張って編集する！笑 I worked hard to cut the frying pan🙃 ・ 📍 @ristorante_** — @zono.sann https://www.instagram.com/reel/C9ACcZtv3u0/
+   - 內容：A creator documents the extreme behind-the-scenes effort of cutting open stainless steel pots and pans to film food content from inside them, showcasing a labor-intensive filmmaking trick in a commercial kitchen.
+22. **今天來個進階版的✨辣奶油義大利麵✨ 上次做完這一篇👉🏻 #4foodie辣奶油義大利麵 大家都在家裡交功課啦🤓✌🏻 這次跟 @jamessharmanchef 來個進階版 五花豬加** — @4foodie https://www.instagram.com/reel/DHTSJ48Tnqw/
+   - 內容：A collaborative cooking reel shows a man and woman making spicy cream pasta completely from scratch, including frying pork belly, making chili oil, milling flour, hand-making egg pasta dough, rolling and cutting noodles,
+23. **How do I made this Custom ravioli🍝❓ watch to find out ✨ approved ❓❓ #ravioli #pasta #fresh** — @mateo.zielonka https://www.instagram.com/reel/DDM1Ja3ovCR/
+   - 內容：A chef demonstrates the step-by-step process of making custom horse-shaped ravioli using a wooden mold, filling, and cutting tools, presented as a satisfying food-craft tutorial.
+24. **Magret au foie gras... Part II Une recette de: Le Grand Manuel du Charcutier (Marie Caffar** — @gregcookandroll https://www.instagram.com/reel/DChmAEIoGP4/
+   - 內容：The post documents a meticulous, traditional French technique of curing a duck breast stuffed with raw foie gras, inviting the audience to follow the long‑term process.
+25. **不管生命多麼短暫，我們要笑著生，笑著享樂，笑著受苦，這才不枉活一生。 #特色小吃 #路邊攤 #美食 #reels #reels2024 #fyp #food #凍梨** — @emodernart https://www.instagram.com/reel/DBbOEFwBvre/
+   - 內容：A short-form cooking tutorial demonstrates how to make an aesthetic 'frozen pear flower' tea by slicing frozen pears, rolling them into rose shapes, placing them in teacups, pouring brewed tea over them, and garnishing w
+26. **Red dragon cabbage/Black currant/Pickled rose hips By: @ilisnyc ●All rights reserved to th** — @chefs_unity https://www.instagram.com/reel/DB0o7ZKILap/
+   - 內容：The post flaunts an extravagant, visually striking red cabbage steak, highlighting the excesses and curiosity of modern haute cuisine.
+27. **Here is how we serve our Adriatic Bouillabaisse. Blue crab, scallops, turbot, and shrimp a** — @algattoverdecasamarialuigia https://www.instagram.com/reel/DAf7zTFtx8L/
+   - caption 無份量，做法要睇片，未補作。
+28. **太威了! 不說還以為真的是高檔干貝! 📌【MEYER美亞】Circulon Total圓滿導磁不沾鍋→ https://supr.link/l9NNq** — @ytower_cooking https://www.instagram.com/reel/DAf6SbyqU_a/
+   - 內容：A short-form cooking tutorial demonstrates how to make a vegetarian 'scallop' by rolling enoki mushrooms in seaweed, coating in flour, pan-frying, and glazing with soy sauce and sugar.
+29. **아기새 둥지,,🐣🤍** — @sibatable https://www.instagram.com/reel/DAaNzmyyH5m/
+   - 內容：A food-art video demonstrates assembling hard-boiled eggs into cute baby-chick figures with carrot feet and placing them in a noodle nest, highlighting the tension between adorable presentation and eating them.
+30. **喜歡點關注哦！ 謝謝🫶🏻 每天分享不一樣的美食 🍱 . . . . . . #美食 #food #me #料理 #instafood#cooking** — @qac1419 https://www.instagram.com/reel/C_am7OZS4uX/
+   - 內容：The post invites viewers to follow the creator for daily home‑cooked food showcases.
+31. **【這樣做蛋餅，少澱粉更酥脆！】📌304不鏽鋼蜂巢烤盤 #Shorts #楊桃美食網** — @ytower_cooking https://www.instagram.com/reel/C_ZNXiWPsSm/
+   - 內容：The video teaches how to make a crisp rice‑paper omelette using a 304 stainless‑steel honeycomb pan, highlighting a low‑starch, crunchy texture.
+32. **Beetroot & Parmesan 🔴 Get the Recipe on @gronda Check the link in the bio. Beetroot and Pa** — @gronda https://www.instagram.com/reel/C_TTwkbtNhM/
+   - 內容：A cooking tutorial demonstrates how to make a puffy beetroot and Parmesan cracker by frying a dried red sheet, resulting in a bright red amuse-bouche.
+33. **Ghevar Recipe 😍 Ingredients •⅓ cup Ghee •Ice Cubes •½ cup + ½ litre Ice Water •1 cup All P** — @artkala4u https://www.instagram.com/reel/C-7gf5JojjO/
+   - caption 有份量/溫度：•2 tbsp Gram Flour
+34. **原來肉鬆可以在家簡單做 肉可以選擇豬/雞/魚 一定要全瘦肉 豬肉以豬里肌最佳，尤其後段最為軟嫩，其次前腿肉 炒製過程大約半小時，剛開始肉較濕潤可以開中火，持續把肉絲拌鬆散，大約10** — @mom_cook_555885 https://www.instagram.com/reel/C9mjB2uS4k_/
+   - caption 有份量/溫度：炒製過程大約半小時，剛開始肉較濕潤可以開中火，持續把肉絲拌鬆散，大約10分鐘後就要全程小火
+35. **Fluffy omelette in India 🥰🤤** — @finalvlogs https://www.instagram.com/reel/C9UAIpAScxm/
+   - 內容：A food vlogger demonstrates how a street vendor in India makes an extremely fluffy soufflé-style omelette by whipping multiple eggs, cooking them in a pan, and serving it folded with sliced onions and ketchup.
+36. **RAVIOLONE RIGATO, TUORLO D’UOVO FONDENTE, PANNA, OLIO ALL’ERBA CIPOLLINA E CAVIALE SIBERIA** — @ruth_foodlover https://www.instagram.com/reel/C6vrISyIYf-/
+   - caption 有份量/溫度：300g farina 00；120g di polpa di spinacino sbianchito e poi frullato；300g di farina 00；300g di farina00；120g di polpa di barbabietola precotta e frullata
+37. **荔枝新吃法 喜歡點關注哦！ 謝謝🫶🏻 每天分享不一樣的美食 🍱 . . . . . . #美食 #food #me #臺灣美食 #料理 #instafood#cooking** — @qac1419 https://www.instagram.com/reel/C96NwnTSJ8J/
+   - 內容：A cooking tutorial demonstrates how to make bacon-wrapped lychees stuffed with shrimp paste, brushed with homemade teriyaki sauce and air-fried for a sweet-savory appetizer.
+38. **Crispy Polenta Tub ✨ @noorboereboom @moldbrotherstestkitchen #gastromy** — @culinary_agency_usa https://www.instagram.com/reel/C9pj-DWItIA/
+   - 內容：The post demonstrates a refined, visually‑appealing crispy polenta dish to highlight culinary expertise and brand collaboration.
+39. **How long do you think this egg is cooked for ? 4 min / 10min / 2hours !???? . Egg yolk con** — @alexthiebaut https://www.instagram.com/reel/C8gnyn0oYRZ/
+   - caption 有份量/溫度：4 min / 10min / 2hours !????
+40. **Scallop Roe Bottarga 🐚 Get the Recipe on @gronda Check the link in the bio. Scallops roe s** — @gronda https://www.instagram.com/reel/C8Z6-naNmtO/
+   - 內容：A short-form cooking tutorial demonstrates how to transform fresh scallop roe into cured bottarga using salt, water, and drying, presented as an educational food-prep reel.
+41. **Posted @withregram • @noa.tasty קונוס טורטיה עם גואקמולי 🥑 מצרכים ל6 יח׳ 🛒 3 טורטיות תרסיס** — @foodmakers_it https://www.instagram.com/reel/C69TX2BoBoK/
+   - 內容：Foodmakers provides a concise, visually satisfying tutorial for making avocado‑filled tortilla cones, encouraging followers to recreate the snack at home.
+42. **There is no limitation in creativity with the products of @moldbrothers - Fishbone mold - ** — @chefstalk https://www.instagram.com/reel/C65NFEsqkrv/
+   - 內容：The post demonstrates how the MoldBrothers fishbone mold can be used to create a distinctive cheese snack, highlighting culinary creativity.
+43. **新奇士巴士即將到站！記得掃車身個QR Code，獨家食譜馬上送到！新奇士聯同 @chef_will.leung 一齊為你打造出3款「新」式住家食譜，一於炒餸加個新奇士，為日常菜式加** — @sunkistcitrushk https://www.instagram.com/p/C6LevX8SHHa/
+   - caption 無份量，做法要睇片，未補作。
+44. **39 million + views Thanks for love & Support ❤️ Samosa folding techniques . filling Recipe** — @globalzaikawithameena https://www.instagram.com/reel/C4XcvZDoYZI/
+   - 內容：Ameena shares a quick, viral‑friendly method for folding veg samosas during Ramadan and points viewers to a full recipe on her reels.
+45. **. ... Summer menu 2021 .. soon .. ............................ Tuna, salmon, avocado, asia** — @salov_maxim https://www.instagram.com/p/CM1UgxWpqGR/
+   - 內容：A professional flat-lay photograph showcases a meticulously plated mosaic of raw tuna and salmon by Russian chef Salov Maxim, promoted as part of his upcoming 2021 summer menu in Yaroslavl.
+46. **自製烤冷面 喜歡點關注哦！ 謝謝🫶🏻 . . . . . . #美食 #美食推薦 #美食日記 #台灣美食 #food #吃貨 #料理 #料理記録 #料理教室#asmrcommuni** — @qac1419 https://www.instagram.com/reel/C5I5Kncy2fU/
+   - 內容：The creator demonstrates how to make homemade grilled cold noodles and related dishes to share with friends.
+47. **Pigeon à la coque !** — @alainpassard https://www.instagram.com/reel/C4Jafa8rstq/
+   - caption 無份量，做法要睇片，未補作。
+48. **BAKED STURGEON/DANISH BLACK LOBSTER/ SPINACH/LOBSTER BISQUE Master Class 🐟 👨‍🍳By: @julian_** — @chefs_unity https://www.instagram.com/reel/C4ECG9GIZGH/
+   - 內容：A chef presents an elaborate baked sturgeon and lobster dish as a masterclass, showcasing high‑level culinary skill.
+49. **昂低卡免油炸 | 只需一個土豆の小狗薯餅 @easy_cook4488 #美食 #甜點 #甜品 #食譜 #簡單料理 #中式#料理 #料理記録 #料理教室 #台灣美食 #台灣#吐司 ** — @food_tracklife https://www.instagram.com/reel/C3zEfOQpR4L/
+   - 內容：A step-by-step cooking tutorial shows how to make cute dog-shaped potato snacks from mashed potato, corn starch, and breadcrumbs, baked until golden and decorated with sesame seed faces.
+50. **꼴뚜기 타피오카 펄 만들기 🦑🫧 1.작은 팬에 물이랑 타피오카를 5:1비율로 잘 섞는다. 2.약불로 계속 저어준다. 3.젤리처럼 뭉치면 불끈다. 4.타피오카 가루** — @sibatable https://www.instagram.com/reel/C3uuWVip2Js/
+   - 內容：A hands-only tutorial shows how to make edible mini squid-shaped tapioca pearls from starch dough, cook them, and serve them in a green drink.
+51. **【偷吃步！免調粉漿做腸粉！】 材料: 米紙 1張 草蝦仁 2隻 蛋液 適量 蔥花 適量 醬料: 水 100克 醬油 50克 糖 20克 做法: 1.先將米紙過水，讓米紙軟化後攤平。** — @ytower_cooking https://www.instagram.com/reel/C3fIPPmMa57/
+   - caption 有份量/溫度：3.放入已經熱好的蒸籠中，蒸8分鐘即可取出。
+52. **牛奶和醋就能做芝士！非常拉絲呢🤍 #芝士 #治癒系美食** — @cake._.0903 https://www.instagram.com/reel/C3HA04JPrWB/
+   - 內容：A creator demonstrates making fresh mozzarella cheese from milk and vinegar at home, then uses it to make an ultra-stretchy cheese sauce poured over spicy instant noodles.
+53. **A chef demonstrates vegetable carving by slicing a cucumber into thin strips and folding t** — @chef.offical.uk https://www.instagram.com/reel/C2-GqgirJR4/
+   - 內容：A chef demonstrates vegetable carving by slicing a cucumber into thin strips and folding them into a decorative flower garnish with a cherry tomato center, placing two finished garnishes on a plate alongside cooked shrim
+54. **This dish is definitely my favourite dish from last year. It combines a tender and flavour** — @mile_pupovac https://www.instagram.com/reel/C22CS1VMpfg/
+   - 內容：Mile showcases a meticulously plated, favorite tuna dish from the previous year, inviting admiration and recipe requests.
+55. **لمون 🍋 زبده بيوريه ————————————————————————————— All things about purée no 4 Lemon & butte** — @chefmostafagoma https://www.instagram.com/reel/C0EtBAEMxTb/
+   - caption 無份量，做法要睇片，未補作。
+56. **贴心女友早起给准备的，我真幸福！#蛋 #女朋友 #好吃#简单 #egg #日常 #美食 #美食推薦 #美食日記 #小吃 #抖音上瘾 #抖音有毒 #抖音精选 #抖音上癮 #抖音视频 ** — @33canteenn_ https://www.instagram.com/reel/Cz8k1J9P4dj/
+   - 內容：The video tries to turn a simple egg‑preparation clip into a meme‑driven joke by overlaying dramatic narration, but the humor does not resonate with viewers.
+57. **茄子這樣做蒜香濃郁一口一個|| #家常菜 #美食日常#美食日常減肥減脂#烹飪 #分享 #料理 #美味 #午餐晚餐 #手作料理 #家常菜 #食譜 #自己煮 #簡單料理 #健康 #飲食** — @food_tracklife https://www.instagram.com/reel/Cr8-DXLMyB4/
+   - caption 無份量，做法要睇片，未補作。
+58. **重新定义方便面 #noodles #foodie #food #foodporn** — @carnegiekaka https://www.instagram.com/reel/C1j69mWLGw6/
+   - 內容：The creator humorously redefines instant noodles by sculpting them into a perfect square cube, using scientific narration to parody high‑end culinary shows and a Mandarin homophone pun.
+59. **您的愛心便是小編更新最大的動力 拜託各位寶寶支持一下🙏 土豆新吃法🥔 酸辣Q彈，超下飯好吃到停不下來！！ #美食#美食推薦#美食日記#做菜#美食分享#好吃#好好吃😋#學習#教學#學** — @qqe.gourmet_ https://www.instagram.com/reel/Cz53gL4r2B5/
+   - caption 無份量，做法要睇片，未補作。
+60. **Mushrooms Steak Recipe 🍄 credit to @millyrocklobster for this one!! Followed his recipe fr** — @sezzy.brown https://www.instagram.com/reel/Czc9NAUpw89/
+   - caption 有份量/溫度：2 tbsp olive oil；2 tbsp butter；2 garlic cloves；1 tbsp fresh lemon juice；Preheat oven to 180C fan forced；Bring a pan to medium/high heat and fry the mushroom on either side using 1 tbsp of the oil and a big pinch of salt and pepper. I find it helps to add a splash of water to the pan, then cover with a lid to help get it steamy which in turn helps the water come out of the mushrooms
+61. **【アメリカンダイナーアンドラAmerican Diner Andra】 鉄板で薄く潰して肉を焼き上げるスマッシュパティのハンバーガー屋さん。 たっぷりのチーズが鉄板に注がれる名物の** — @uryo1113 https://www.instagram.com/reel/Ct6i7Uhoikb/
+   - 內容：A food video from Tokyo's American Diner Andra showcases an indulgent smash burger served in a pool of melted cheese, presented with a humorous 'Japan is living in 2050' framing.
+
+## 甜品烘焙（98）
+
+1. **Pavlova with raspberry and fresh herbs. Technique, Flavor, craftsmanship, this dessert has** — @culinaireinspiratie https://www.instagram.com/reel/Dfy7OCfRzFz/
+   - 內容：A professional pastry chef demonstrates the meticulous preparation of a deconstructed pavlova with raspberry and fresh herbs, piping meringue, filling it with cream and matcha, and assembling it over raspberries, set to 
+2. **Un véritable nuage de douceur..🥞✨ 📍201 rue Sainte - Catherine, 33000 BORDEAUX 📍7 rue Romig** — @myfluffy.fr https://www.instagram.com/reel/DePWMDxsfuf/
+   - 內容：A short-form video demonstrates the preparation of thick Japanese-style fluffy pancakes at My Fluffy, showing batter being piped into metal rings on a hot griddle, cooked, flipped, and plated with caramel sauce, serving 
+3. **【décoration】 伝統的なケーキの装飾 「美しさ」は 日常をさらに豊かなものへ 導いてくれる と、信じて。 若きパティシェ、パティシエールにも 引き継いでもらえたら 嬉しい** — @tamamille1996 https://www.instagram.com/p/DdI769_mrT0/
+   - 內容：A close-up video demonstrates a baker using a long metal spatula to create a precise herringbone texture on light brown buttercream frosting, showcasing traditional cake decoration as beautiful everyday art.
+4. **在家復刻 餐廳級鐵鍋鬆餅 終於撐到星期五了 沒什麼是來一份鬆餅過不去的 一份不夠再來一份！ 參考 @a_wen_kitchen @oliver_little_green 的完美食譜** — @lisalin.chun https://www.instagram.com/reel/DcSXJPLRLHE/
+   - 內容：A home-cooking tutorial video demonstrates how to make a restaurant-style Dutch Baby Pancake in a cast-iron skillet, showing the full process from mixing batter to baking it until puffed and topping it with smoked salmon
+5. **Here’s the recipe for my Wet Look Leather that’s edible! Here’s how I created edible wet-l** — @diyacakesit https://www.instagram.com/reel/DcBimXJyYRf/
+   - caption 有份量/溫度：•	1 tbsp gelatine (9 g)；•	2 tbsp water (30 g)；•	1.5 tsp glycerine (7 g)；•	1 tsp glucose (7 g)；•	50 g condensed milk；1.	Bloom the gelatine in water for 5 minutes.
+6. **喜歡點關注哦！ 謝謝🫶🏻 . . . . . . #美食 #food #cooking #台灣美食 #香港美食 #吃貨 #吃播#吃 #湯圓 #飽 #餓 #銅板美食 #火鍋 #烹飪 ** — @qac1419 https://www.instagram.com/reel/DOXSJTBkwcY/
+   - 內容：A calm, visually-driven cooking tutorial demonstrates three summer recipes — pork floss and mochi pancake tacos, mango milk jelly sago dessert, and lychee jasmine iced tea — presented as an aesthetic home-cooking guide.
+7. **第一次教親子班， 其實都真係幾好玩幾開心， 多謝客戶中銀香港既信任， 畀我自己完全由零開始去籌備一個活動， 原來同cooking class係唔一樣， 由場地佈置，去到教學流程入面** — @chef_will.leung https://www.instagram.com/reel/DN5aKc0ie-Y/
+   - 內容：A Hong Kong chef documents his first parent-child ice-skin mooncake workshop for Bank of China Hong Kong, showing the venue setup, group photos with branded MOON boxes, and hands-on teaching moments with kids and parents
+8. **Get the Recipe on @gronda Find the link in the bio. Indulge in this stunning fusion desser** — @gronda https://www.instagram.com/reel/DORLcBujzya/
+   - 內容：A short-form cooking video demonstrates how to assemble a layered mango dessert with passion fruit jelly, coconut rice, and fresh mango slices, presented as a visually appealing vegan recipe to drive viewers to an extern
+9. **Recipe guide step by step. Black sesame cream cheese ganache 400 grams white chocolate 200** — @alaaaboelkhair https://www.instagram.com/p/DM0i3knhw3c/
+   - caption 有份量/溫度：400 grams white chocolate；200 grams cream cooking；200 grams cream cheese；80 grams black sesame praline；75 grams butter；50 grams honey 🍯
+10. **Amaretto Espresso Ice Cream A frozen experience with depth and intensity. Velvety custard-** — @angelos_koligliatis https://www.instagram.com/reel/DMyQZfHoqGs/
+   - 內容：Chef Angelos demonstrates a luxurious amaretto‑espresso custard ice cream, emphasizing deep flavor and refined plating for a high‑end culinary audience.
+11. **Full recipe for Black sesame cream cheese ganache 😋😍 400 grams white chocolate 200 grams c** — @alaaaboelkhair https://www.instagram.com/reel/DMvap0EhadD/
+   - caption 有份量/溫度：400 grams white chocolate；200 grams cream cooking；200 grams cream cheese；80 grams black sesame praline；75 grams butter；50 grams honey 🍯
+12. **喜歡點關注哦！ 謝謝🫶🏻 . . . . . . #美食 #food #cooking #台灣美食 #香港美食 #吃貨 #吃播#吃 #湯圓 #飽 #餓 #銅板美食 #火鍋 #烹飪 ** — @qac1419 https://www.instagram.com/reel/DLovBTsy4S-/
+   - 內容：The post shows a concise tutorial for turning leftover rice porridge into a chocolate‑flavored frozen dessert and a solid rice cake, encouraging followers to try the hack.
+13. **Get the Recipe on @gronda Find the link in the bio. Transform your leftover bread into an ** — @gronda https://www.instagram.com/reel/DLiGDPqN48z/
+   - 內容：A step-by-step cooking video demonstrates how to make 'Bread Cream' by infusing toasted leftover bread into cream, straining it, chilling, and piping it as a dessert.
+14. **very easy to make it’s just apple + almond cake + caramel cream + vanilla sauce + apple je** — @alaaaboelkhair https://www.instagram.com/reel/DLNkpa5hW1n/
+   - 內容：Alaa Abo Elkhair uses a viral high‑energy meme audio to attract viewers to a meticulously crafted apple‑based gourmet dessert, creating a visual‑audio contrast that serves more as a branding hook than a comedic punchline
+15. **It’s shiny ✨ stable and for sure tasty 😋 for the full recipe leave comment down below and ** — @alaaaboelkhair https://www.instagram.com/reel/DKfMoELhd2D/
+   - 內容：Alaa teases a glossy caramel glaze and uses the post to generate engagement by offering the full recipe to anyone who comments.
+16. **料理知識を学ぶアカウント レシピに隠れた［なぜ］を教えます －－－－－－－－－－－－－－－－－－ 【エビ風船】 ◼️材料 海老(殻付き) 10尾 塩 少々 ［膨らむ衣］ (A)片栗** — @mmcooking_555 https://www.instagram.com/reel/DKaY9f4zZ7J/
+   - caption 有份量/溫度：(A)片栗粉　65g；(A)コーンスターチ　20g；(A)薄力粉　10g；(A)ベーキングパウダー　3g；(A)サラダ油　100g
+17. **Step by step full recipe of Black lemon whipped ganache 100 grams milk 100 grams heavy cre** — @alaaaboelkhair https://www.instagram.com/p/DKaK_5QBHaC/
+   - caption 有份量/溫度：100  grams milk；100  grams heavy cream；60  grams honey；45  grams gelatin mass 1:5 200 bloom；250  grams white chocolate；400  grams cold  heavy cream
+18. **That black lemon 🍋 It’s unique and exotic as it’s really tasty for full recipe comment dow** — @alaaaboelkhair https://www.instagram.com/reel/DKNKYdch8T0/
+   - 內容：A Dubai-based pastry chef demonstrates how to make a 'black lemon' filling, showing the process from grinding dried black lemons to creating a piped ganache-like mixture, while prompting viewers to comment for the full r
+19. **✨ Crystal Chocolate Recipe! 🍫 A shiny, crunchy twist on dark chocolate – easy to make and ** — @gleb24tazenkov https://www.instagram.com/reel/DKKXlU-o3r4/
+   - caption 有份量/溫度：500 ml water；1 kg sugar；400 g dark chocolate；Mix water and sugar, bring to a boil over high heat, and heat to 135°C.
+20. **The full recipe. 😋😋😋. Banana 🍌 saffron 250 grams banana puree 250 grams heavy cream 500 gr** — @alaaaboelkhair https://www.instagram.com/reel/DJ7y2gbBwbt/
+   - caption 有份量/溫度：250 grams banana puree；250 grams heavy cream；500 grams white chocolate；100 grams butter；3 grams sea salt；Saffron.  Less than 1 gram or one gram  it’s up to you
+21. **Extraction Method Part 2: Cryo Reduction We discuss how the home or centrifugless chef can** — @chefway__ https://www.instagram.com/reel/DJxQfR3pBWM/
+   - caption 有份量/溫度：- 1 kg celeriac in its skin, washed and cut into even-sized pieces of 30 g, 600 g water；“The lingering taste or caudalie of this celeriac concentrated flavor extract is in the range 1 to 1.5 minutes, compared with about 10 to 20 seconds for normal celeriac.”
+22. **大阪に新しくできた@fsosakaの広東料理#江南春をクチバシレンズ使って撮影してみた！ マクロレンズの使い方結構難しかったので色々試してみたい！気になることあればコメントしてね。** — @zono.sann https://www.instagram.com/reel/DI_RcurPlHC/
+   - 內容：A professional chef demonstrates preparing a baked crab gratin in a commercial kitchen while a second person films the process with a smartphone mounted on a tray, showcasing macro food videography techniques.
+23. **The leaf pressing kit from @moldbrothers has always been and still is one of my favourite ** — @andrea_mattasoglio https://www.instagram.com/reel/DI6m-6rsFT8/
+   - caption 有份量/溫度：Here you’ve got a wild garlic based leaf made by mixing 60g of egg white, 45g of wild garlic oil, 3g of salt, 50g of flour, 20g of corn starch and 10g of icing sugar. Once smooth, spread the batter on the proper stencil and bake the leaves at 160C for around 5-6 minutes, then press the leaves into the mold to make them even more realistic. Note that the mold has to be warm to get the best result. 
+24. **【ぷるぷるドーム型台湾カステラ🥚】 岐阜県美濃加茂市にある『若尾製菓』 様々なお菓子を製造し全国各地に販売する 夢のようなお菓子工場✨️ 今回注文したのはシルクロッシュ(台湾カステ** — @gacchi_gourmet https://www.instagram.com/reel/DHvK6szzCrz/
+   - 內容：A commercial bakery worker demonstrates the full production process of a bright yellow dome-shaped Taiwanese castella cake, from mixing batter and baking to filling with piped whipped cream and presenting the finished fl
+25. **Crispy Salmon Skin 🎏 Get the Recipe on @gronda Find the link in the bio. There is no doubt** — @gronda https://www.instagram.com/reel/DIHObrNtidD/
+   - 內容：A short-form cooking video demonstrates how to turn salmon skin into a crispy sandwich crust filled with mousse, then plates it elegantly with herbs, caviar and sauce.
+26. **P.O.V 我哋啲片係點拍 (完成品喺片尾) 嗰日去到西貢落晒雨，想去唯一認知有得賣海膽嗰檔冇開，落湯雞咁周圍行咩人都問，灰到爆諗緊唔知呢個#BxCHK18D系列 - 西貢區仲拍唔** — @burxclem https://www.instagram.com/reel/DHqg-bwyzvc/
+   - 內容：The post demonstrates that the Samsung Galaxy S25 Ultra makes high‑quality, AI‑enhanced mobile food filming easy and rewarding, while offering a limited‑time HK$500 Klook gift‑card promotion.
+27. **【子供のころの夢を叶える…？】生肉っぽい〇〇作ってみた🥓 実はこれ.... お肉に見える、絶品ムースケーキ！🍰 チーズとラズベリーのハーモニーがめっちゃ美味しいんだけど、実際食べて** — @tastemade_japan https://www.instagram.com/reel/DHqI3oKBN02/
+   - caption 有份量/溫度：ラズベリーピューレ 300ml；砂糖 60g；ゼラチン 16g；ゼラチン用水 80ml；クリームチーズ 250g；生クリーム 100ml
+28. **It’s time for one of the most joyful sights of the season - cows heading back outside afte** — @moldbrothers https://www.instagram.com/reel/DHjKu-oocJm/
+   - 內容：A chef demonstrates crafting an edible cow-shaped tuile sandwich filled with beef tartare, decorated with microgreens and flowers, presented on a wooden stand.
+29. **Crispy Chicken Skin 🐓 Get the Recipe on @gronda Find the link in the bio. Taking the skin ** — @gronda https://www.instagram.com/reel/DGbYs33tD3J/
+   - 內容：The post demonstrates how to transform chicken skin into a crisp snack, promoting nose‑to‑tail cooking and directing viewers to the Gronda app for the full recipe.
+30. **Stuffed Lamb 🐑 Wild mushrooms, spinach, anis glazed carrot, garlic cream. Prepared by chef** — @platingartmedia https://www.instagram.com/reel/DGaY-PdR-7V/
+   - 內容：A professional chef demonstrates the preparation of a stuffed lamb saddle roulade with spinach and mushroom filling, wrapped in caul fat, roasted and pan-basted, then plated with an anise-glazed carrot.
+31. **Sühring -I can't believe I've finally dined at @restaurant_suhring after knowing them for ** — @chef_zortan https://www.instagram.com/p/DF4JysZS2B_/
+   - 內容：A seventeen-image carousel showcasing meticulously plated fine-dining courses from Bangkok's Sühring restaurant, including dishes and a final group photo with chefs, presented as a celebratory personal review by chef Zor
+32. **U Shaped Napoleon Wow @hivestudio_wangqing - @chefstalk loves you #chefstalk #pastry** — @chefstalk https://www.instagram.com/reel/DCtzAahoCMx/
+   - 內容：A professional pastry tutorial demonstrates how to create a U-shaped Napoleon (mille-feuille) using a metal mold, layering baked puff pastry, vanilla cream, chocolate insert, and caramel, finished as an elegant afternoon
+33. **Chocolate soufflé 🍫 Credit @jerome.chaucesse Get İnspired Chef @jerome.chaucesse DM for cr** — @chefpanel https://www.instagram.com/reel/DCovbCFNltc/
+   - 內容：A short food video shows a chocolate soufflé in a dark ramekin being finished by pouring liquid around its base, causing it to rise dramatically, then being scooped to reveal an airy interior, presented as fine-dining pa
+34. **Chef potato hacks 🥔 Plating art with each recipe. Fantastic! - Pommes fondant @julescookin** — @platingartmedia https://www.instagram.com/reel/DCIKP07o2iH/
+   - 內容：A curated compilation showcases five high-end chef techniques for transforming potatoes into plated art, including fondant, rose, pavé, scales, and croissant shapes, presented as visually satisfying cooking inspiration.
+35. **Golden Kiwi flowers. Simple, sweet and cruncy. Credit @dolcemente_milla Get İnspired Chef ** — @chefpanel https://www.instagram.com/reel/DCRj8Aqtsuz/
+   - 內容：A short-form cooking reel demonstrates how to make decorative edible kiwi flowers by thinly slicing kiwi, dehydrating the slices in a commercial oven, shaping them in a silicone mold, and plating them as garnish on a fin
+36. **Upwards dripping chocolate platelets“ By @dives_josh Get İnspired Chef @dives_josh DM for ** — @chefpanel https://www.instagram.com/reel/DCK5IfVN0Fr/
+   - 內容：A professional chef demonstrates an artistic chocolate technique, dipping a tool into melted chocolate and lifting it to create upward-dripping stalactite-like platelets that are used as elegant garnishes on pastries.
+37. **Learn how to create unusual and complex shades on gingerbread 🎄🍪 By @knick_knack_mary** — @simplistic_food https://www.instagram.com/reel/DBrkVLvMQZL/
+   - 內容：The post demonstrates how to achieve nuanced shading on gingerbread cookies, showcasing expert decorative techniques for festive baking.
+38. **Parmesan Crisp 🧀 Get the Recipe on @gronda Get the link in the bio. Watch Chef @brianredzi** — @gronda https://www.instagram.com/reel/DAL9ALkNf4v/
+   - 內容：A chef demonstrates a viral cooking hack for making crispy Parmesan chips by grating cheese, mixing with hot water, rolling thin, drying, and deep-frying.
+39. **✨„Amber Caramel Dome Technique“✨ By @dives_josh #recipe #recipevideo #caramel #sugardome #** — @chefpanel https://www.instagram.com/reel/C_0nA4Hom73/
+   - 內容：The post showcases an amber caramel dome technique, dramatized with epic music to turn a precise culinary process into a visually striking, humor‑infused tutorial.
+40. **Carpaccio | Feigen | #carpaccio #feigen #cremepatissiere #reels #insta #food #foodporn #li** — @frenchiekitchenclub https://www.instagram.com/reel/C_lLI6TNhe5/
+   - 內容：A hands-only cooking reel demonstrates making a fig carpaccio dessert with crème pâtissière, inspired by chef Jordi Roca, showing each step from smashing a frozen fig to torching sugar and plating.
+41. **Chocolate Sauce Glass Art Hack – Fancy or Fail? 🍫✨ Thanks for inspiration @easycoock Testi** — @dobrovolskyi_hchef https://www.instagram.com/reel/C_dYO_VoZB6/
+   - 內容：A chef tests a viral chocolate-sauce glass-art hack, using a milk frother to swirl syrup into decorative patterns inside a wine glass before pouring milk to complete a visually appealing drink.
+42. **懶人版-杜拜巧克力😘 @cake._.0903 #巧克力 #治癒系甜點** — @cake._.0903 https://www.instagram.com/reel/C_Xt3nbPhnO/
+   - 內容：A quick, no‑bake chocolate snack that’s easy to make and meant to bring a comforting, playful bite of indulgence.
+43. **Evgeny Kostyuchenko is a skilled cake artist celebrated for his remarkable cake designs, o** — @artcraft.diy https://www.instagram.com/reel/C_Su53rNBHK/
+   - 內容：The post celebrates Evgeny Kostyuchenko’s extraordinary cake artistry, highlighting his intricate character cakes and the visual impact of his work.
+44. **【令人無法拒絕的點心組合，不小心會一次吃太多！】 📌304不鏽鋼蜂巢烤盤→ https://supr.link/vyVGl #Shorts #楊桃美食網 #鬆餅 鬆餅 #麻糬 🔅牛** — @ytower_cooking https://www.instagram.com/reel/C_Re9VciRns/
+   - caption 有份量/溫度：🔅牛奶40cc、蛋一顆、鬆餅粉80g和在一起；🔅麻糬200g+奶油10g放入微波調理盒加熱後和在一起，揉至光滑 (鬆弛不會回彈)
+45. **Orange🍊🍊 . . From @chefcatchangan (All credit goes to the rightful owner)💜 . . Follow @foo** — @foodvalleyyy https://www.instagram.com/reel/C_LYtzgBYRZ/
+   - 內容：A macro close-up video shows an orange being precisely peeled and its individual juice vesicles extracted with tweezers, presented as satisfying food ASMR content.
+46. **Chips like these can be great decorations for your desserts, cakes, or cocktails. They can** — @chef.majk https://www.instagram.com/reel/C-Ph79fISvR/
+   - 內容：The post teaches a precise method for making translucent pear chips that can be used as elegant edible decorations.
+47. **วุ้นมะพร้าวไร้กะลา 🥥🫶🏻 Ingredients 🥥 - น้ำมะพร้าวน้ำหอม 1 ลิตร - ผงวุ้น 10 กรัม - เจลาติน ** — @nn.hcafe https://www.instagram.com/reel/C-AWTJxPjWL/
+   - 內容：A hands-only cooking tutorial demonstrates how to make Thai coconut jelly (wun maphrao) by boiling aromatic coconut water with agar, gelatin, sugar and pandan leaf, then pouring it into hollowed young coconut shells to s
+48. **Recipe out now on @gronda ! Link in bio & stories!! Transparent blueberry tartlet. A combi** — @dolcemente_milla https://www.instagram.com/reel/C8Wl0OUoQfo/
+   - caption 無份量，做法要睇片，未補作。
+49. **"GLASS LEAF" 🍂 Try to use everything and waste nothing. Quote from chef Jason. By Head-Che** — @culinaireinspiratie https://www.instagram.com/reel/C-FDQLMMv35/
+   - 內容：A step-by-step culinary tutorial demonstrates how to create a translucent 'glass leaf' garnish from pear leaves by soaking, cleaning, and dipping in syrup, presented as a fine-dining waste-nothing technique.
+50. **蝦滑肥牛響鈴卷 喜歡點關注哦！ 謝謝🫶🏻 每天分享不一樣的美食 🍱 . . . . . . #美食 #food #me #臺灣美食 #料理 #instafood#cooking** — @qac1419 https://www.instagram.com/reel/C99YGJqyXpv/
+   - 內容：A side-by-side cooking tutorial comparing a minimal "others do" method versus the creator's more generous version for making shrimp-paste beef tofu-skin rolls (响铃卷) simmered in tomato sauce, presented as an upbeat home-c
+51. **小碗米糕 喜歡點關注哦！ 謝謝🫶🏻 每天分享不一樣的美食 🍱 . . . . . . #美食 #food #me #臺灣美食 #料理 #instafood#cooking** — @qac1419 https://www.instagram.com/reel/C9572hVy1Xr/
+   - 內容：Heesan Park demonstrates a straightforward method to turn ordinary rice into soft, sweet small‑bowl rice cakes using a meat grinder or soy‑milk machine.
+52. **Over the weekend, Lois and I celebrated Philippine Independence Day by attending our city’** — @chefpanel https://www.instagram.com/reel/C92AGjhIrxF/
+   - caption 有份量/溫度：4g Gelatine powder；2Tbsp Water；1c Heavy cream；1c 2% Milk；1/3c Sugar；1/4tsp Salt
+53. **Whipped Salted Caramel 🧡🤎 👨‍🍳By: @delight_macaron _______________________________ TAG @che** — @chefs_unity https://www.instagram.com/reel/C9pwLMgoB8A/
+   - 內容：A close-up food video shows a gloved hand removing plastic wrap from a tray of smooth caramel, pouring more caramel over it, and then whipping it with an electric mixer until thick and fluffy, presented as whipped salted
+54. **Bientôt les premières figues du jardin au @fscapferrat 😍 Gavottes croustillantes, crémeux ** — @pierrejean_quinonero https://www.instagram.com/reel/C9kZnGPCW54/
+   - 內容：Pierre‑Jean Quinonero teases an upcoming, artistically plated fig dessert to build anticipation for the summer fig harvest and reinforce his reputation as a champion pastry chef.
+55. **早餐必做麻薯肉鬆蛋烘糕 ‼️ 平底鍋就能搞定 有手就會的平底鍋料理早餐,下午茶吃 都很合適~鬆軟的餅還有糯嘰嘰的麻薯和鹹甜的肉鬆 真的超好吃 喜歡點關注哦！ 謝謝🫶🏻 每天分享不一** — @qac1419 https://www.instagram.com/reel/C9i4GcdSPyp/
+   - 內容：A calm, step-by-step cooking tutorial showing how to make a Taiwanese-style breakfast pancake filled with stretchy mochi and savory pork floss, presented as an easy pan-fried snack for breakfast or afternoon tea.
+56. **🍠 Sweet potato never tasted this goooood 🍠 Is it just me or has everyone's feed been swamp** — @jun.and.tonic https://www.instagram.com/reel/C9Yxtz1p3_N/
+   - caption 有份量/溫度：4 sweet potatoes, baked at 160°C for 45 minutes；25g (2 tbsp) sugar；80ml (1/3 cup) milk；120ml (1/2 cup) heavy cream；3ml (1/2 tsp) vanilla extract, optional；60g (4-5 tbsp) sugar, for the brulee
+57. **Fish Skin Taco 🌮 Get the Recipe on @gronda Check the link in the bio. When a recipe calls ** — @gronda https://www.instagram.com/reel/C9DHGUTt14Z/
+   - 內容：A chef demonstrates making crispy fish skin tacos as a gluten-free amuse-bouche, turning discarded fish skin into edible shells.
+58. **Day 6 of Vegetable Season 🪴 - mushroom or sea anemone? - wild strawberries are coming in f** — @nomacph https://www.instagram.com/p/C8paSblqgMn/
+   - 內容：A behind-the-scenes carousel from Copenhagen restaurant Noma documents Day 6 of its Vegetable Season, showing meticulous prep across nine clips: a mushroom sliced into a flower and soaked, fresh wild strawberries present
+59. **Smooth & creamy espresso cheesecake nestled in a decadent chocolate biscuit crust- probabl** — @soohyunlees https://www.instagram.com/reel/C8ekjT5ydSu/
+   - 內容：A polished social-media cooking reel demonstrates how to make an espresso chocolate Basque cheesecake, showing the full process from crust to baked slice, presented as an appetizing tutorial to promote the creator's paid
+60. **Making of the delicious Duck Pie by @chef_rogulskij at @thegamebirdlon @thestaffordlondon ** — @four_magazine https://www.instagram.com/reel/C8M0t45pmvP/
+   - 內容：A professional kitchen tutorial shows the step-by-step assembly and baking of an elaborate duck Wellington-style pie, revealing a layered interior of meat, mushroom duxelle, and green puree, presented as fine-dining cont
+61. **Baked Peach with Italian Meringue, Rose Syrup, and Anise Hyssop by @chefspatisserie @vestr** — @chefsroll https://www.instagram.com/reel/C7c-PHVoc7t/
+   - 內容：A high-production cinematic cooking video demonstrates the step-by-step creation and elegant plating of a baked peach dessert with Italian meringue, rose syrup, and anise hyssop, set to classical music.
+62. **The Game Bird’s duck pie? 🥧 At @thestaffordlondon Restaurant @thegamebirdlon Love Gourmet ** — @simplistic_food https://www.instagram.com/reel/C7SRnHcs0Ns/
+   - 內容：A professional chef demonstrates the step-by-step assembly of a refined duck pithivier at The Game Bird restaurant, layering meat and green herb filling in pastry, baking it to golden perfection, and revealing the pink i
+63. **用一顆金莎巧克力 做出超好吃的棒棒糖冰淇淋🤤 #治癒系甜點** — @cake._.0903 https://www.instagram.com/reel/C6xGXBsvyst/
+   - 內容：The creator demonstrates a quick, homemade chocolate‑coated ice‑cream lollipop recipe, emphasizing its superior taste and surprise interior.
+64. **油條加蝦滑 氣炸一下 真的很好吃🤤 #治癒系美食** — @cake._.0903 https://www.instagram.com/reel/C6fB7-HPWHh/
+   - 內容：A cooking tutorial video demonstrates how to make air-fried youtiao stuffed with shrimp paste and served with pineapple and sauces.
+65. **Garnish séries 1, Cucumber . Credit @plated_flavors3t Get İnspired Chef @plated_flavors3t ** — @chefpanel https://www.instagram.com/reel/C6enHwWIaj6/
+   - 內容：The post showcases a curated cucumber garnish tutorial to inspire chefs and promote community sharing.
+66. **Bœuf Wellington - girolles - lard de Colonnata - estragon. By @bozarrestaurant_karentorosy** — @chefpanel https://www.instagram.com/reel/C6d8CkPIFtF/
+   - 內容：A professional chef demonstrates the meticulous preparation of a refined Beef Wellington with girolles, Colonnata lardo, and tarragon, showcasing fine-dining plating from raw meat to finished dish.
+67. **. Art of Pastry by Chef Maxence Barbot @maxence.barbot 🇫🇷♥️ Prep day for 3-day masterclass** — @honeybeeseoul https://www.instagram.com/reel/C6TdIaSyVTe/
+   - 內容：A professional pastry chef prepares ingredients for an upcoming masterclass, demonstrating precise techniques like flattening kiwi slices into a decorative sheet, presented as promotional prep content without dialogue.
+68. **🍵濃厚カスタードが溢れる抹茶ブリュレバウムケーキ🍵 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ 武蔵小杉にあるMYSTAR BASEさん(@mystar_base)の 「ダブル抹茶ブリュレ」750** — @yuuuuto38 https://www.instagram.com/reel/C6QxZekvPAX/
+   - 內容：The post highlights and recommends Mystar Base’s double matcha brûlée baumkuchen, emphasizing its rich matcha layers, caramelized top, and visual ‘lava’ effect.
+69. **教你快速做出超好吃的甜筒冰淇淋❤️ #治癒系甜點** — @cake._.0903 https://www.instagram.com/reel/C6QEVl1vl_f/
+   - 內容：A quick, step‑by‑step tutorial for making a homemade chocolate ice‑cream cone that aims to provide a comforting, visually appealing treat.
+70. **超級簡單的杏仁脆片❤️ #治癒系甜點** — @cake._.0903 https://www.instagram.com/reel/C6QELEdvSQy/
+   - 內容：A step-by-step cooking video demonstrates how to make crispy almond slices from scratch, showing ingredient mixing, spreading, baking, cutting, and final packaging.
+71. **Asparagus Cremeux 🌱 Ingredients: Asparagus 200g White onion 1 Extravirgin olive oil tt Veg** — @andrea_mattasoglio https://www.instagram.com/reel/C6Ed_9jIusT/
+   - caption 有份量/溫度：Asparagus 200g；Vegetable broth 200g；Fresh cream 75g；Egg yolk 40g；Gelatin sheet 4g；Cut the asparagus and the onion. Fry them in a pan, then add the vegetable broth and fresh cream and let them cook for about 10 minutes. Blend everything, pass it through a fine sieve, add the egg yolks and back to the heat. Let it keep cooking until the cream reaches 85 degrees. Add the previously soaked and squeeze
+72. **Silky White Chocolate Fabric . . By @diyacakesit . . How to make it: 30g gelatine powder 6** — @chef.style https://www.instagram.com/reel/C53cPg-vYgq/
+   - caption 有份量/溫度：30g gelatine powder；60g water；60g white chocolate；1 tsp glycerine；Add the water in the gelatine powder and let it rest for 10 mins to bloom.；Add 1 tsp glycerine and mix well.
+73. **The ultimate comfort dish, elevated: • 👨‍🍳 @chefmichaelmina ‘s signature dish of 𝗟𝗼𝗯𝘀𝘁𝗲𝗿 𝗣** — @bestrestaurantsguide https://www.instagram.com/reel/C39E7S-szdY/
+   - 內容：A server tableside opens a steaming lobster pot pie at an outdoor California restaurant, revealing creamy lobster bisque and root vegetables inside a golden pastry crust, then plates it for diners who toast with white wi
+74. **空氣炸鍋桃花酥做法 喜歡點關注哦！ 謝謝🫶🏻 . . . . . . #美食 #美食推薦 #美食日記 #美食摄影 #台灣美食 #香港美食 #美食俱楽部 #吃貨 #吃播#吃 #湯圓 ** — @qac1419 https://www.instagram.com/reel/C37skYQyxM_/
+   - 內容：A step-by-step UGC cooking tutorial shows how to make flower-shaped red-bean pastries called "peach blossom crisp" using an air fryer, ending with the golden baked result presented as attractive and tasty.
+75. **🥕 Carottes au barbecue, sorbet fanes de carottes, sobacha et galanga #carotte #galanga #go** — @braise.paris https://www.instagram.com/reel/C35V8D9t3cc/
+   - 內容：A professional chef at Paris restaurant Braise demonstrates the preparation and artistic plating of a fine-dining carrot dessert featuring barbecued carrots, carrot-top sorbet, and galangal sauce.
+76. **MOSAIC LEEK VINAIGRETTE 😋 By @qistohtheone Get İnspired Chef @qistohtheone DM for credit o** — @chefpanel https://www.instagram.com/reel/C3fBD0SIX4v/
+   - 內容：A chef demonstrates a visually striking 'mosaic leek vinaigrette' by braising leeks, rolling them tightly in nori seaweed, chilling the log, slicing it to reveal a stained-glass pattern, and plating it with cream and cit
+77. **Yoghurt chantilly, pink grapefruit compote, grapefruit marmalade🍋🍦 By @thedorchester Love ** — @simplistic_food https://www.instagram.com/reel/C3YjmF2M4ky/
+   - 內容：The post showcases a romantic, high‑end swan‑shaped meringue dessert to promote the Cake & Flowers brand.
+78. **Let’s make a chervil sorbet!🌿🍧 New @gronda is up! . . #chefs #chefstableatbf #chefsroll #c** — @pedevilla.thomas https://www.instagram.com/reel/C3W7lAnNOvz/
+   - 內容：Chef Thomas demonstrates a chervil sorbet made with a Ninja ICE CREAM Maker, highlighting the new @gronda product and his culinary expertise.
+79. **Smoked Mackerel Snack 🎣 Our friends @moldbrotherstestkitchen @moldbrothers give a lot of t** — @chefstalk https://www.instagram.com/reel/C3GB4i9saF6/
+   - 內容：A chef creates a hyper-realistic smoked mackerel snack by blending fish into a paste, stenciling a mackerel skeleton pattern with colored batter onto a silicone mold, baking it into crisp fish-shaped crackers, and assemb
+80. **𝗡𝗲𝘄 - 𝗥𝗲𝗮𝗹𝗶𝘀𝘁𝗶𝗰 𝗖𝗶𝘁𝗿𝘂𝘀 𝗧𝘂𝗶𝗹𝗹𝗲 𝗠𝗼𝗹𝗱 🍋🍊 Now available, our new Realistic Citrus Tuille Mold.** — @moldbrothers https://www.instagram.com/reel/C3FqIjfojGw/
+   - 內容：A professional pastry chef demonstrates how to create hyper-realistic edible citrus slices using a MoldBrothers silicone mold, mixing egg, flour, butter and zest for the peel, then filling with blood-orange juice gel, ba
+81. **Gin & Tonic Salmon 🧡 Mousse made of Smoked Salmon marinated in Gin, Tonic Gel pearl,Cucumb** — @chefs.vic https://www.instagram.com/p/C2zcJdOpG-f/
+   - 內容：A close-up photograph showcases an artistically plated Gin & Tonic Salmon dish with cucumber ribbons and edible flowers, highlighting fine-dining culinary artistry.
+82. **Caramelos crujientes con papel de arroz Ingredientes: - Hojas de papel de arroz - Toffee 1** — @ro_arroyo https://www.instagram.com/reel/C2xU3HlIvbx/
+   - caption 有份量/溫度：- Toffee 100 gr azúcar y 100 gr nata；4. Horneamos a 200 grados hasta que se hinchen ..
+83. **DAY194 Four Cuisines of Grapes-1#fypage #fyp #fypシ #fypppppppppppppppppppppppppppppppppppp** — @taobaobao810 https://www.instagram.com/reel/C2j-1K4ykfo/
+   - 內容：The post showcases a visually striking, grape‑based dessert tutorial that blends traditional Chinese flavors with modern ASMR cooking aesthetics.
+84. **不凹底不塌缩的酥皮大泡芙来啦，个个大空心，酥到掉渣！巨好吃呀 @easy_cook4488 #美食 #甜點 #甜品 #食譜 #簡單料理 #中式#料理 #料理記録 #料理教室 #台灣** — @food_tracklife https://www.instagram.com/reel/C1qjRTnJncQ/
+   - 內容：A step-by-step cooking tutorial demonstrating how to make homemade crispy choux puffs (酥皮泡芙) that stay hollow and don't collapse, showing dough preparation, baking, and filling.
+85. **통귤 테린느🍊 ⠀ ※재료 귤, 초콜릿 130g, 우유 600ml, 설탕 130g, 한천가루 7g, 코코아파우더 25g ⠀ 1. 초콜릿 130g을 부순다. 2. 부** — @thingthing.kr https://www.instagram.com/reel/C22DI9gRBz4/
+   - caption 有份量/溫度：귤, 초콜릿 130g, 우유 600ml, 설탕 130g, 한천가루 7g, 코코아파우더 25g；1. 초콜릿 130g을 부순다.；2. 부순 초콜릿, 우유 600ml, 설탕 130g, 한천가루 7g, 코코아파우더 25g을 넣고 섞는다.
+86. **Whole turbot stuffed with a sufflé on truffle, served with a sauce blanquette saturated wi** — @nordic_chefs https://www.instagram.com/reel/C2sFQtxsNNr/
+   - 內容：A professional chef demonstrates a high-end fine-dining preparation of whole turbot stuffed with truffle mousseline and served with a blanquette sauce loaded with trout roe and Antonius caviar, presented as a sponsored N
+87. **@tastyjapan 👈他のレシピもチェック！ 【レンチンするだけ♪アイスでプリン作ったら極上のとろける口溶けに！？】とろぷるプリン レシピが知りたい方はプロフィールのリンクをク** — @tastyjapan https://www.instagram.com/reel/C2WmlY9MpVt/
+   - caption 有份量/溫度：200ml matcha ice cream；200ml milk；30g corn starch；600W. Add milk and corn starch into the bowl and mix well. Microwave for 5 minutes
+88. **熊大麻糬🐻 真的好可愛呀🤤 #麻糬 #治癒系甜點** — @cake._.0903 https://www.instagram.com/reel/C2TVDkGv7ks/
+   - 內容：A cute bear‑shaped mochi cake tutorial that delights viewers and sparks translation requests and ordering interest.
+89. **用荔枝做出來一顆荔枝❤️ #創意甜點 #治癒系甜點 #荔枝** — @cake._.0903 https://www.instagram.com/reel/C2BNZ_FvsWx/
+   - 內容：A polished food-tutorial video demonstrates how to make an oolong-lychee dessert that looks like a real lychee fruit, showing each step from peeling fresh lychees to molding, coating, and plating the finished treat.
+90. **看起來好好吃啊🤤🤤🤤 / 完整版： https://is.gd/a6HCMC 連結不能點？歡迎私訊索取「草莓龍鬚糖」完整版連結 點首頁來解鎖📣播Bar療一下📣廣播專區 想看更多有趣** — @ettodayboba https://www.instagram.com/reel/C167CQrPJU3/
+   - 內容：The post demonstrates how to make strawberry‑flavored dragon‑beard candy at home and invites viewers to try the recipe via a linked full version.
+91. **Green Vegan Kale Crisp Recipe! 🍃 First, clean and blanch the kale in plenty of salted wate** — @andrea_mattasoglio https://www.instagram.com/reel/C12FwcwIskL/
+   - caption 有份量/溫度：Then combine 60g of liquid kale, 25g of isomalt sugar, 15g of glucose syrup, 20g of corn starch and 2g of salt. Blend it until smooth.；Transfer the mixture into a saucepan and heat it until it thickens. Let it cool down a bit, then spread it on a baking mat and cook at 100C degrees for about 1 hour. Take it out of the oven and give it an irregular shape while still hot. It’ll soon get super crunch
+92. **@tastyjapan 👈他のレシピもチェック！ 【旨すぎてハマる！】カリカリなのにふわっふわ！！フライパンで焼くだけ！新食感きな粉餅 レシピが知りたい方はプロフィールのリンクをク** — @tastyjapan https://www.instagram.com/reel/C1RMjTwIHYe/
+   - 內容：A quick pan‑fried kinako mochi snack that’s crispy outside, fluffy inside, presented in a short, upbeat reel.
+93. **Timballo 🍝 The pasta is cooked. Signature dish of Michelin-star chefs Floriano Pellegrino ** — @platingartmedia https://www.instagram.com/reel/C1QQYZVooCF/
+   - 內容：A professional chef demonstrates the meticulous construction of a Michelin-starred pasta timballo, coiling bucatini into molds, layering cream and ragù fillings, steaming, glazing, and plating it as fine-dining art.
+94. **Jelly ball tapi buat dia giant 🤣 salam isnin semua ✨ #kuihtitisanhujan #jellyball #pudingb** — @basickeli https://www.instagram.com/reel/C0-_FUlBeZp/
+   - 內容：The creator demonstrates a simple mandarin orange jelly recipe, presenting it as a giant, meme‑worthy "Dragon Ball" dessert.
+95. **這是米其林三星廚師田村浩二自稱為「一生中最好的」焦糖布丁食譜，試過之後你會知道，他確實沒扒瞎 @easy_cook4488 #美食 #甜點 #甜品 #食譜 #簡單料理 #中式#料理** — @food_tracklife https://www.instagram.com/reel/C0-zWsCB9Z5/
+   - 內容：A step-by-step cooking tutorial demonstrates how to make a rectangular caramel flan pudding, showing the full process from caramel sauce to unmolding and tasting, presented as a Michelin-starred chef's 'best ever' recipe
+96. **湯圓酥 把湯圓和蛋撻皮放進炸鍋，瞬間變成一道美食，外皮酥... @easy_cook4488 #美食 #甜點 #甜品 #食譜 #簡單料理 #中式#料理 #料理記録 #料理教室 #台** — @food_tracklife https://www.instagram.com/reel/C0I4uvtJA_u/
+   - 內容：A short-form cooking tutorial demonstrates making 'tangyuan pastry' by placing glutinous rice balls into egg tart shells, brushing with egg wash, adding black sesame, and air-frying until golden and gooey.
+97. **Coffee Toast / Rotiboy or Roti’O Toast 📝 Recipe ☕️ Coffee 3 tsp • Instant Coffee 1 tbsp • ** — @ichomecafe https://www.instagram.com/reel/Cz0m89svJAp/
+   - caption 有份量/溫度：3 tsp • Instant Coffee；1 tbsp • Hot Water；60g • Butter；60g • Powdered Sugar；70g • Flour；- Preheat the oven to 170°C
+98. **哪個男朋友不會給女朋友做冰山熔岩巧克力蛋糕 @easy_cook4488 #美食 #甜點 #甜品 #食譜 #簡單料理 #中式#料理 #料理記録 #料理教室 #台灣美食 #台灣#吐司** — @food_tracklife https://www.instagram.com/reel/CzQULUmBHXv/
+   - 內容：A short-form cooking tutorial demonstrates how to make a no-bake 'iceberg lava' chocolate cake using one egg yolk, sugar, heavy cream, and dark chocolate melted together, poured into empty milk cartons, chilled, and dust
+
+## 中式料理（25）
+
+1. **Crystal Flower Dim Sum🌸🥟 광고 | @deokhwa.official 탱글한 새우와 감칠맛 가득한 명란으로 속을 채우고, 명란을 수술처럼 올려낸 ** — @ssole.days https://www.instagram.com/reel/DgBuhuYvq1k/
+   - caption 有份量/溫度：덕화명란 알래스카산 온명란 500g M사이즈 1알；밀전분(등면가루) 80g, 감자전분 20g, 끓는 물 100ml, 식용유 1T, 소금 한꼬집；덕화명란 알래스카산 온명란 2T (남은 명란은 토핑용으로!), 새우살 150g, 차가운 무염 버터 10-15g, 다진 대파(흰 부분) 1T, 다진 생강 1t, 미림 1T, 백후추 약간
+2. **The secret to the ultimate Cantonese Pork Belly 🐷** — @fallowchefs https://www.instagram.com/reel/DdYzZ88IsqA/
+   - 內容：A professional chef demonstrates a detailed, two-day technique for making Cantonese pork belly with ultra-crispy crackling, focusing on pre-prep steps rather than just oven cooking.
+3. **聽說是快失傳的技術😳意外很好吃！** — @foodtinne https://www.instagram.com/reel/DZCZcP_v0Md/
+   - 內容：A food video demonstrating a traditional technique for wrapping a raw egg yolk inside seasoned meat filling to make a boiled soup dumpling where the yolk stays intact, presented as a nearly lost culinary skill.
+4. **看上去像火腿片的腐乳脆片，带着发酵的鲜味 Fermented bean curd chips that look like sliced ham with a fresh flav** — @chefchriszhong https://www.instagram.com/reel/DT9j6kvEyay/
+   - 內容：A Chinese chef demonstrates how to make a crispy, marbled chip from fermented bean curd that visually imitates Spanish ham or wagyu beef, revealing the plant-based trick after building viewer expectation.
+5. **喜歡點關注哦！ 謝謝🫶🏻 . . . . . . #美食 #food #cooking #台灣美食 #香港美食 #吃貨 #吃播#吃 #湯圓 #飽 #餓 #銅板美食 #火鍋 #烹飪 ** — @qac1419 https://www.instagram.com/reel/DLLcIixzKMR/
+   - 內容：A concise video tutorial demonstrating how to blend a universal BBQ seasoning and apply it to pork belly lettuce wraps, encouraging viewers to follow for more home‑cooking content.
+6. **#食譜** — @tonyong1015 https://www.instagram.com/reel/DH5BiJpTFPi/
+   - 內容：A Chinese-language cooking tutorial demonstrates four practical techniques for removing the vein from raw shrimp, presented as a quick kitchen hack.
+7. **客家酿猪皮 过年肯定要做这些好吃寓意又好的菜啊** — @anchorsarah2024 https://www.instagram.com/reel/DFL6ef3TLKy/
+   - 內容：The post teaches how to make the festive Hakka pork‑skin dish “金镶玉” for Chinese New Year, emphasizing its taste and auspicious symbolism.
+8. **【自製家常辣油，爆香是關鍵！徹底爆出辣椒美味，比買的更好吃！ 】 📌新會員註冊送100元購物金💰 😃快加入→ https://shop.ytower.com.tw/ #中日大戰 #** — @ytower_cooking https://www.instagram.com/reel/DCdp0Y1umHL/
+   - 內容：A Chinese-language cooking tutorial demonstrates how to make homemade chili oil in a glass jar by layering chili flakes, powder, garlic, sesame seeds, sugar and salt, then pouring hot oil in three stages to release aroma
+9. **簡易手作糖葫蘆🍓 #治癒系甜點** — @cake._.0903 https://www.instagram.com/reel/DCROQJKSFcp/
+   - 內容：A calm, step-by-step UGC cooking tutorial demonstrating how to make easy homemade tanghulu by microwaving sugar and water, dipping strawberries and other fruit, and wrapping them in crispy spun-sugar threads.
+10. **空氣炸鍋烤脆皮五花肉 喜歡點關注哦！ 謝謝🫶🏻 . . . . . . #美食 #美食推薦 #美食日記 #美食摄影 #台灣美食 #香港美食 #美食俱楽部 #吃貨 #吃播#吃 #湯圓** — @qac1419 https://www.instagram.com/reel/DCIk690yeu9/
+   - 內容：A concise, step‑by‑step air‑fryer recipe for crispy pork belly shared to inspire home cooks.
+11. **蔬菜水晶皮冻 ，晶莹剔透，好看好吃 #相機食先 #美食 #homecooking #recipe #foodstagram #dinner #breakfast #foodgasm** — @pipp_kam_fai https://www.instagram.com/reel/DAVE9aIuvqi/
+   - 內容：A Chinese-language cooking tutorial demonstrates how to make homemade vegetable crystal pork-skin jelly (aspic), showing step-by-step preparation from boiling pig skin to slicing the chilled jelly, presented as a healthy
+12. **喜歡點關注哦！ 謝謝🫶🏻 . . . . . . #美食 #美食推薦 #美食日記 #美食摄影 #台灣美食 #香港美食 #美食俱楽部 #吃貨 #吃播#吃 #湯圓 #飽 #餓 #銅板美** — @qac1419 https://www.instagram.com/reel/C_4NvEKSEEV/
+   - 內容：A Chinese-language cooking tutorial demonstrates how to make classic fried stuffed dough balls with a sugar and sesame filling, from boiling flour paste to shaping, filling, and deep-frying golden pastries.
+13. **3秒鐘幫雞翅去骨學起來！🔥 中秋節還想秀一波嗎 這一招推薦給你們！ 雖然成品會留下兩個小洞 但是不用擔心 基本上都不影響 還是可以塞飯塞泡菜塞明太子%#^@$ 還可以享受一口吃雞翅** — @wei.cooks https://www.instagram.com/reel/C_vCBciSFTF/
+   - 內容：A short-form cooking tutorial demonstrates a super-fast method to debone a raw chicken wing using scissors and hand pressure, presented by chef Wei Wei as a Mid-Autumn Festival hack.
+14. **[#BxC客席主廚] 打風最好就係低調喺屋企用啲外賣牛雜同隔夜飯整返個Fine Dine 嘢食吓 俾個like對宣揚香港飲食文化咁有熱誠嘅人啦！ #其實係醬爆牛雜炸湯圓** — @burxclem https://www.instagram.com/reel/C_k1KL0yhbE/
+   - 內容：A Hong Kong food creator demonstrates a step-by-step tutorial for turning takeout beef offal and leftover rice into an elaborate fine-dining-style 'sauce-exploded beef offal fried tangyuan' dish.
+15. **哪個天才～我會笑💩 @cake._.0903 #療癒 #美食#豆腐 #火鍋 #food #funny #治癒 #舒壓 #美食分享** — @cake._.0903 https://www.instagram.com/reel/C8bvxIqvQ5Z/
+   - 內容：A playful camping hot‑pot video uses smiley‑face tofu and a notification sound to create a lighthearted, meme‑style joke about food ‘talking.’
+16. **有认识的菌子吗？#野生菌#蘑菇 #采野生菌 #松茸 #毒蘑菇 #毒蘑菇鉴别#羊肚菌 #毒蝇伞 #毒蝇鹅膏菌** — @bebetan1341 https://www.instagram.com/reel/C7whQ0JuPLq/
+   - 內容：A Chinese-language foraging video identifies over a dozen wild mushrooms in the field, labeling each as edible, tasty, or highly poisonous with on-screen text and voiceover.
+17. **Trending noodles with egg sauce recipe in China. Do you want to try? #recipe #cooking #chi** — @foodiechina888 https://www.instagram.com/reel/C6ymioLLcIt/
+   - 內容：A fast-paced cooking tutorial demonstrates a trending Chinese noodle dish with a savory egg-based sauce, walking viewers through cracking eggs, frying aromatics, adding bean pastes, and finishing with peppers, presented 
+18. **大家敲碗的嫩雞胸煮法來了～ 就是因為這個煮法太簡單太方便 所以最近的生菜雞胸拌飯吃得那麼勤勞 我也持續好幾年都這麼煮 每次的雞胸肉都很鮮嫩不乾柴 大家一定要儲存這個作法 再來跟我分** — @misocondo https://www.instagram.com/reel/C5x0ynVv3XK/
+   - 內容：A short-form cooking tutorial demonstrating a quick lazy-person method for poaching ultra-tender chicken breast, showing ingredients, timing, and the juicy result.
+19. **土耳其米布丁❤️奶味濃郁 甜度剛好 非常好吃🤤 #土耳其米布丁 #治癒系甜點** — @cake._.0903 https://www.instagram.com/reel/C5CX6OivF-g/
+   - 內容：A Chinese-language cooking tutorial demonstrates how to make Xinjiang/Turkish milk rice pudding (Sütlaç) using leftover rice, milk, cream, egg yolk and cornstarch, finished with a thick caramelized milk skin in an air fr
+20. **鹹蛋海鮮粥 喜歡點關注哦！ 謝謝🫶🏻 . . . . . . #美食 #美食推薦 #美食日記 #美食摄影 #台灣美食 #香港美食 #美食俱楽部 #吃貨 #吃播#吃 #湯圓 #飽 #** — @qac1419 https://www.instagram.com/reel/C4VRo0Iymvp/
+   - 內容：A home-cooking tutorial shows step-by-step preparation of salted egg seafood porridge, emphasizing rich broth from shrimp heads and salted duck eggs, aimed at food enthusiasts.
+21. **蒜蓉魷魚做法 喜歡點關注哦！ 謝謝🫶🏻 . . . . . . #美食 #美食推薦 #美食日記 #美食摄影 #台灣美食 #香港美食 #美食俱楽部 #吃貨 #吃播#吃 #湯圓 #飽 ** — @qac1419 https://www.instagram.com/reel/C3v-Vbuy4aT/
+   - 內容：A simple, step‑by‑step guide to making garlic vermicelli steamed squid, positioned as an easy, family‑friendly recipe.
+22. **【空心菜梗別丟掉！做醃菜，鹹香爽脆，保證下飯！】 #Shorts #楊桃美食網 #醃菜 #菜梗 空心菜梗做醃菜🔅鹹香下飯 🔅材料 空心菜梗 300克 鹽 4克 蒜頭 50克 辣椒 ** — @ytower_cooking https://www.instagram.com/reel/C3eRYe_oFQx/
+   - caption 有份量/溫度：啤酒 500c.c.
+23. **黃金萬兩做法 喜歡點關注哦！ 謝謝🫶🏻 . . . . . . #美食 #美食推薦 #美食日記 #美食摄影 #台灣美食 #香港美食 #美食俱楽部 #吃貨 #吃播#吃 #湯圓 #飽 ** — @qac1419 https://www.instagram.com/reel/C3MaZPmL8EQ/
+   - 內容：A step-by-step cooking tutorial demonstrating how to make 'Huang Jin Wan Liang' (Golden Ten Thousand Taels), a festive Chinese New Year dish of crispy fried corn kernels tossed in salted egg yolk sauce and served in a fr
+24. **Magical Oriental Dough#Dumpling Shape#Imaginary Dumplings#Cabbage shaped Dumplings#Creativ** — @wangyu3851 https://www.instagram.com/reel/C2-8pcbBp0x/
+   - 內容：A close-up hands-only video demonstrates how to shape two-tone dough into realistic cabbage-shaped dumplings, showcasing a creative Chinese culinary art technique set to upbeat instrumental music.
+25. **Onerilen sayfa @zayiflatanbaci @birindirimdelisi @bakinnebuldum1 @influencerinizgeldii Tel** — @sefinsecimi https://www.instagram.com/reel/C2NLdcPKm70/
+   - 內容：A hands-only tutorial demonstrates wrapping zongzi (Chinese sticky-rice dumplings) in bamboo leaves while a Chinese voiceover explains difficulty sourcing leaves, set to upbeat music and paired with a Turkish caption tha
+
+## 日式料理（10）
+
+1. **Pulling tendons #yakitori #焼き鳥 #whoupyankingontheirtendonrn** — @yakitorials https://www.instagram.com/reel/DYsbzgQSew-/
+   - 內容：A hands-only kitchen tutorial shows a chef using a small knife to cut and pull the tendons out of a raw chicken leg for yakitori, demonstrating a precise butchery technique.
+2. **柑橘胡椒 / Citrus Koshō** — @nielsserved https://www.instagram.com/reel/DYCV43Dsape/
+   - 內容：A private chef demonstrates the labor-intensive process of making homemade citrus kosho, a Japanese fermented condiment, by hand-zesting lime, grapefruit, and kaffir lime, finely chopping Thai and green chilies, and mixi
+3. **漆黒オムライスに卵黄が溢れ出す衝撃がヤバい！ 店名：デリツィオーゾ0141 最寄り駅：御徒町駅（東京都） ラム肉のボロネーゼを使った香ばしいライスをイカ墨入りの卵液で包む“黒オムラ** — @harapeko_jpn https://www.instagram.com/reel/DJVhzO2TOed/
+   - 內容：A dramatic Instagram reel showcases a novel black omurice with overflowing yolk, sparking both awe and disgust among viewers.
+4. **【茄子變身蒲燒鰻魚？！】📌IRIS鑽石塗層不沾鍋具12件組→ https://bit.ly/3LJgxVO 食譜→ https://bit.ly/42F1xPM #楊桃美食網 #R** — @ytower_cooking https://www.instagram.com/reel/DJFw5hVN67b/
+   - 內容：A cooking tutorial shows how to prepare eggplant to mimic Japanese kabayaki unagi (grilled eel), peeling, steaming, scoring, simmering in soy-based sauce, and serving over rice with sesame seeds.
+5. **かお |秘密のごちそうデリレシピ 他のレシピはこちらから→ @kao_deli お知らせ📢 いつも観てくださりありがとうございます この度 レシピ本の出版が決まりました 本当は 今** — @kao_deli https://www.instagram.com/reel/DIqzJIQzr06/
+   - 內容：A Japanese home-cooking tutorial demonstrates how to fold and fry spring-roll wrappers into edible bouquet shapes, then fill them with fresh greens, herbs, crumbled egg yolk and white, and dressing to create a decorative
+6. **Smoked egg yolk カラスミ風 卵黄の燻製 ※作り方の詳細は、YouTubeにアップした同動画のコメント欄に固定しています。 #燻製 #燻製器 #宅飲み #晩酌 #珍味** — @smoky2801 https://www.instagram.com/reel/DH8Ixm-JSt4/
+   - 內容：A Japanese cooking tutorial demonstrates how to make 'karasumi-style' smoked egg yolks by curing yolks in soy sauce for five days, smoking them for 30 minutes, then air-drying for three days before grating over rice.
+7. **他のレシピはこちらから💁‍♀️ @kao_deli \大葉で作る/ 【リーフスナック】 大葉の模様が可愛い パリパリの大葉スナックです🌿 ぷっくり膨らんだ衣が特別で 色んなシーンに** — @kao_deli https://www.instagram.com/reel/DADZqVFg4PB/
+   - caption 有份量/溫度：⚫︎小麦粉　　　　　　　  20g；⚫︎コーンスターチ　　　  20g
+8. **你也是金針菇控？** — @colleen_wei https://www.instagram.com/reel/C9U3_S6PQiW/
+   - 內容：Colleen invites fellow enoki‑mushroom fans to connect while demonstrating a cheap, elegant eggplant sushi recipe set to a popular pop track.
+9. **Watermelon Tataki 🍉 Get the recipe exclusively on the @gronda app, check the link in the b** — @gronda https://www.instagram.com/reel/C66o_7NNxii/
+   - 內容：A professional chef demonstrates how to transform watermelon into a malleable, seared 'tataki' that mimics tuna sashimi, showcasing modernist vegan Japanese cuisine to promote the Gronda recipe app.
+10. **After thoroughly removing the blood from the bones of the hairtail fish, drying, and roast** — @mr.hachiro https://www.instagram.com/reel/C3GgnophUpi/
+   - 內容：A Japanese fish enthusiast demonstrates an elaborate ikejime-based process to make hairtail fish dashi—flushing blood from the fillet, sun-drying for two weeks, roasting, then simmering with ginger—and concludes the resu
+
+## 分子料理（27）
+
+1. **Bogavante. Cada pase es un ejercicio de precisión. Reservas/Bookings: www.vororestaurant.c** — @vorobyalvarosalazar https://www.instagram.com/reel/DebrzTyAMdD/
+   - 內容：A cinematic, high-production video showcases a Michelin-starred chef meticulously preparing two elaborate lobster dishes at VORO restaurant, emphasizing precision and artistry through close-up plating sequences set to dr
+2. **“A burst of Spritz Cocktail flavor, in just one” 💣✨ Available at the ⭐️ one-Michelin-star ** — @anthonynguyen.71 https://www.instagram.com/reel/DZ9pa94y2So/
+   - 內容：A chef demonstrates the precise preparation of a molecular-gastronomy dessert—a spritz-cocktail-flavored tart topped with an edible bubble—showcasing fine-dining plating technique at a Michelin-starred restaurant.
+3. **The full recipe of our famous Nitro-coconut. The tools for working with the liquid nitroge** — @vakuum_by_martin_lippo https://www.instagram.com/reel/DZXUFGroAxR/
+   - 內容：Chef Martin Lippo demonstrates a molecular-gastronomy 'Nitro-coconut' recipe, creating edible chocolate-coconut shells filled with a frozen coconut-water-Malibu mixture using liquid nitrogen.
+4. **Spherification Omelet & Recipe Inspired by one of the most iconic techniques developed at ** — @moldbrotherstestkitchen https://www.instagram.com/reel/DZH5zvaIjBy/
+   - 內容：A professional chef demonstrates molecular gastronomy spherification to create a mushroom omelet sphere with a liquid center, explaining the science behind calcium gluconate and sodium alginate reactions.
+5. **Milk Skin Scallop Crisp At @savage.oslo they developed a beautiful technique that transfor** — @moldbrothers https://www.instagram.com/reel/DYzXimWtvJL/
+   - 內容：A chef demonstrates turning caramelized milk skin into a scallop-shaped edible crisp for a fine-dining petit four, while a rap track with profanity and a racial slur plays over the visuals.
+6. **Graviera Cheese Espuma Ingredients for 0,5 L Siphon : 👇 •120 g Cretan Graviera cheese (Gre** — @angelos_koligliatis https://www.instagram.com/reel/DPJiDn9jVoo/
+   - caption 有份量/溫度：•120 g Cretan Graviera cheese (Greek hard cheese with nutty flavor, similar to Gruyère)；•30 g grated Parmesan cheese；•150 g whole milk；•110 g heavy cream (35% fat)；•60 g butter；•60 g chorizo sausage, thinly sliced
+7. **How to make a crispy and fluffy beignet sphere? Chef @mikecornelissen created this recipe ** — @moldbrothers https://www.instagram.com/reel/C-aW9m0okBd/
+   - caption 有份量/溫度：- 460 grams of self-raising flower；- 10 grams of salt；- 140 grams of Trisol；- 400 ml. of whole milk
+8. **Get the Recipe on @gronda Find the link in the bio. Watch Chef @dome.marotta transform a s** — @gronda https://www.instagram.com/reel/DMGIaDUt_vT/
+   - 內容：A chef demonstrates a Japanese-inspired culinary technique for creating thin, silky sheets from whipped egg whites, then plates them as an elegant wrapper for a raw yolk and vegetable dish.
+9. **👀 YOGURT & CHERRY SPHERE 🍦🍒 With black sesame on top 🖤 @amourdrink.tv nailed it again! 🔥 •** — @barmagazine https://www.instagram.com/reel/DItZ1MGoi7D/
+   - caption 有份量/溫度：• Blend 2 Fierbois lemon yogurts, 100ml water & 10g Calcium Lactate. Let rest.；• Mix 1 plain yogurt + 100ml Amarena cherry syrup.；• Mix 6g sodium alginate + 1L demineralized water.；• Heat your liquid to 60°C.；• Dip frozen spheres in the alginate bath for 2 min, then rinse.
+10. **Frozen Lemon Foam Recipe 🫧🍋 🔑 Want to bring more creativity into your kitchen? My Modern G** — @gourmet_mentor https://www.instagram.com/reel/DIMt5-9MIkn/
+   - 內容：A hands-only cooking tutorial demonstrates how to make 'Frozen Lemon Air' foam by blending lemon juice, egg white, water, sugar and lecithin then aerating it with an aquarium pump, scooping the fluffy result onto fresh o
+11. **Rhubarb Ring ⭕️ Get the Recipe on @gronda Find the link in the bio. It’s that beautiful ti** — @gronda https://www.instagram.com/reel/DHjRcsXN_Rq/
+   - 內容：A short-form cooking tutorial demonstrates how to create a decorative edible cylinder called a Rhubarb Ring by slicing rhubarb thin, brushing with glucose, drying, and wrapping around a mold to hold a foam dessert.
+12. **Amazing technique @christianlesquer - @chefstalk loves you #chefstalk** — @chefstalk https://www.instagram.com/reel/DHX6cTbML4U/
+   - 內容：The post highlights a high‑end restaurant’s precise method for creating a gourmet fried sphere, emphasizing the chef’s skill and the dish’s visual appeal.
+13. **Olive Oil Caramel 🫒 Get the Recipe on @gronda Find the link in the bio. How do you go abou** — @gronda https://www.instagram.com/reel/DG2h6q1NNm_/
+   - 內容：The post demonstrates an innovative olive‑oil caramel technique and leverages it to promote the Gronda recipe app.
+14. **Living Salt 🧂 Get the Recipe on @gronda. Find the link in the bio. What would you say if I** — @gronda https://www.instagram.com/reel/DEdAT8BN5BN/
+   - 內容：A professional chef demonstrates the 'living salt' technique using sodium acetate to cook fish and vegetables via exothermic crystallization, presented as an educational culinary innovation promoted by the Gronda app.
+15. **Hot goat cheese foam, recipe in the video. — Espuma caliente de queso de cabra, receta en ** — @vakuum_by_martin_lippo https://www.instagram.com/reel/DECxcIIo34Y/
+   - 內容：A professional chef demonstrates how to make a hot goat cheese foam using an iSi siphon stabilized with xanthan gum, providing a step-by-step tutorial and exact recipe.
+16. **Smoked eel & Parmesan cheese By: @dani.hoefnagels ●All rights reserved to the respective o** — @chefs_unity https://www.instagram.com/reel/DDonmS3tI_1/
+   - 內容：A close-up culinary video demonstrates molecular gastronomy technique: a chef fills a ladle mold with cream, inserts smoked eel and Parmesan, seals it, and deep-fries it into a golden sphere.
+17. **Crispy pineapple leaves 170 g pineapple juice 15 g potato starch 50 g of isomalt sugar 15 ** — @lohula_gourmet_at_home https://www.instagram.com/reel/DCMeyI9Mm3B/
+   - caption 有份量/溫度：170 g pineapple juice；15 g potato starch；50 g of isomalt sugar；15 g glucose；Spread the mixture out using a leaf stencil and bake for approximately one hour at 120C.
+18. **Chicken Skin Crumble 🐔 Get the Recipe on @gronda. Find the link in the bio. While there de** — @gronda https://www.instagram.com/reel/DBx_rE6t7VR/
+   - 內容：A professional chef demonstrates how to transform raw chicken skin into crispy "Chicken Skin Crumbs" by boiling, blending with tapioca flour, xanthan gum and stock, then deep-frying, presented as a fine-dining technique 
+19. **Egg 3 Ways 🥚 Get the Recipe on @gronda Get the link in the bio. The humble egg has come a ** — @gronda https://www.instagram.com/reel/DATrgqatSvv/
+   - 內容：A professional chef demonstrates a fine-dining "Egg 3 Ways" dish, creating an egg foam base, an egg cream filling, and a crispy fried egg yolk served in a kataifi nest, showcasing advanced culinary technique.
+20. **OKOZE FISH COATED WITH ABALONE AND POACHED IN BOUILLABAISSE SAUCE MAY QUEEN POTATO, FENNEL** — @losier_jp https://www.instagram.com/p/C_DVIvMzNcy/
+   - 內容：A high-end restaurant showcases a meticulously plated Okoze fish coated with abalone in bouillabaisse sauce, highlighting fine-dining craftsmanship.
+21. **Egg or not too Egg 🥚 The goal of this creation was to mimic a realistic egg, but entirely ** — @moldbrotherstestkitchen https://www.instagram.com/reel/C3-fjCtosHL/
+   - 內容：A chef demonstrates creating a hyper-realistic edible egg with a mannitol shell filled with coconut foam and liquid mango yolk.
+22. **Egg Caviar 🥚 Get the Recipe on @gronda Check the link in the bio. Nope, this is not spheri** — @gronda https://www.instagram.com/reel/C-IolOJtYsP/
+   - 內容：Egg whites can be transformed into caviar‑like pearls using simple heat, offering a striking garnish that bridges molecular gastronomy and home cooking.
+23. **Spritz in a bubble 💥🫧 The perfect appetizer before your 3-Michelin star experience. 👨‍🍳By:** — @chefs_unity https://www.instagram.com/reel/C9Nx5aUI-DX/
+   - 內容：The post showcases an avant‑garde spherified appetizer designed for a 3‑Michelin‑star experience, highlighting artistic plating over practical consumption.
+24. **‼️NOUVELLE TECHNIQUE DE CUISINE MOLÉCULAIRE 🌺Air glacé de chocolat blanc et fleur de hibis** — @chef.fidelromero https://www.instagram.com/reel/C6g6hOCoD6X/
+   - 內容：A chef demonstrates a molecular gastronomy technique to create a bright pink frozen hibiscus and white chocolate air, showing the full process from infusing dried hibiscus flowers to plating the finished foamy dessert.
+25. **The carbonated sphere. Awesome technique love it. By Head-Chef @vakuum_by_martin_lippo 🎥 B** — @culinaireinspiratie https://www.instagram.com/reel/C3XGGsUspEt/
+   - 內容：A professional chef demonstrates a molecular gastronomy technique for creating translucent carbonated spheres by mixing liquids, forming them in a bath, and charging them in an ISI siphon, presented as a visually satisfy
+26. **What’s flexible ganache? 🍫 It’s exactly what it sounds like – a chocolate ganache that’s s** — @ilaria_pastrychef https://www.instagram.com/reel/C11hVoPpo-q/
+   - 內容：The post demonstrates a flexible chocolate ganache tutorial while promoting a vegan ebook, using a viral audio clip to attract attention.
+27. **X-mas Eve! 🔮 By @vanoostrestaurant @florisvstraalen has prepared a festive dessert for his** — @moldbrothers https://www.instagram.com/reel/C1O9tHfosUd/
+   - 內容：A professional pastry chef demonstrates the step-by-step creation of an intricate mandala tuile and assembles a festive Christmas dessert featuring yogurt mousse, sugar sphere, and spruce ice cream.
+
+## 廚房技巧（34）
+
+1. **Turbot Farce Mold Two years ago, we developed the Turbot Farce Mold together with @speelma** — @moldbrothers https://www.instagram.com/reel/DffDDyNtazd/
+   - 內容：Video demonstrates a professional chef using the Turbot Farce Mold to create an edible fish roulade that mimics turbot skin, layering fish farce and green puree before boiling and plating, promoting the tool for sustaina
+2. **Chicken trussing masterclass by @riceknight88 @cafebouludto** — @willkresky https://www.instagram.com/reel/Dcm9G-li77G/
+   - 內容：A professional chef demonstrates rapid chicken trussing technique in a commercial kitchen, showcasing skilled knife work and twine handling that viewers praise while making lighthearted bondage jokes.
+3. **180 eggs… no stress 👀🔥 This is how we do it in a professional kitchen. Straight into the R** — @iamchefkhalid https://www.instagram.com/reel/DcYBC7WK2L8/
+   - caption 有份量/溫度：63°C for 30 minutes.；2 minutes… that’s it.；30 mins in shell → ice → poach 2 mins
+4. **コテで簡単に薄皮が剥げる😊 なのでデカいイカの造りもヤワヤワっ🦑** — @yuji_takata_ika_oyaji https://www.instagram.com/reel/DY4KRDqTLaD/
+   - 內容：A close-up kitchen video shows a person's hands using a small metal spatula to peel an extremely thin, translucent membrane off squid flesh on a cutting board, demonstrating a simple technique for preparing large squid.
+5. **Stuffed deboned turbot wrapped in caul fat, lemon thyme and sages, with a mussel sauce wit** — @nordic_chefs https://www.instagram.com/reel/DXcFZnZiAak/
+   - 內容：A professional chef demonstrates how to debone, stuff, and grill a turbot, finishing it with a luxurious caviar‑infused mussel sauce.
+6. **This is the science behind Brining 🧂 💧For these brines, I used 5L of boiling water to diss** — @fallowrestaurant https://www.instagram.com/reel/DMnJHsTIZNU/
+   - caption 有份量/溫度：(This would mean the fish brine at 5% would be 500g of salt per 10L of water)；⏲️Time: 40 minutes；⏲️Time: 1 hour 45minutes
+7. **熱熱又白呼呼的鹽巴！儀式感！ 近來翻譯影片的心得是，IG的族群蠻重視「美感」和新知。 而臉書的族群一定要有快速的Hook，內容倒是無所謂🤷 我盡量翻譯不同專頁的影片，而不是單獨翻譯** — @dr.kyle_modern_tcm https://www.instagram.com/reel/DLotJajSB0f/
+   - 內容：The video demonstrates a sodium‑acetate over‑saturated solution that crystallizes and releases modest heat, marketed as a novel ‘living salt’ cooking trick, while prompting debate over its practical culinary value.
+8. **Recipe - Black Potato Chips by @selvaggio95 Andrea Selvaggini, Italian chef of @savage.osl** — @moldbrothers https://www.instagram.com/reel/DKKC-OYxYVz/
+   - caption 有份量/溫度：Sweet potato – 450 g；Potato – 250 g；Water – 400 g；Maltodextrin – 70 g；Isomalt – 70 g；Glucose powder – 35 g
+9. **How to make a fancy “summer salad” Inspired by @qistoh_ #Cookingtechniques #cookingskills ** — @lohula_gourmet_at_home https://www.instagram.com/reel/DJ7KppEM57M/
+   - 內容：A hands-only cooking tutorial demonstrates how to assemble an elegant mini summer salad by hollowing a cucumber slice, filling it with herbed cheese, and topping it with meticulously arranged thin radish slices to create
+10. **Beef & Pork Skewers 🍢 Get the Recipe on @gronda Find the link in the bio. As barbecue seas** — @gronda https://www.instagram.com/reel/DJj6n1rtacq/
+   - 內容：A chef demonstrates a meticulous technique for making beef and pork skewers by layering thin slices of beef sirloin and pork jowl, seasoning, rolling, cutting into uniform cubes, skewering, grilling over charcoal, and fi
+11. **軟絲「萊氏擬烏賊（學名：Sepioteuthis lessoniana）為槍烏賊科擬烏賊屬的動物」 神經締，生魚片前置作業第一關！ #季藝日本料理 #美食 #生魚片 #野外尋寶 #** — @firbrian https://www.instagram.com/reel/DIlabXlTVn6/
+   - 內容：A short instructional video shows a chef performing ikejime nerve-tightening on a live bigfin reef squid before sashimi preparation, demonstrating the rapid color change after brain death.
+12. **Rapidité efficacité, une astuce intéressante. #boucherie #astuces #jaimemonmetier #boucher** — @les_garcons_bouchers_eres https://www.instagram.com/reel/DFkpOyCg2G_/
+   - 內容：The post teaches a quick string‑tying hack for lamb ribs, offering a practical butcher shortcut.
+13. **🎨🍳 When creative Culinary Meets Luxury! 🍳🎨 Who knew you could turn a simple egg into a squ** — @krabbenfisher https://www.instagram.com/reel/DEtKPy3yzxy/
+   - 內容：A short-form cooking video demonstrates transforming boiled eggs into perfect squares and then decorating them with carrot-cut Louis Vuitton logos and handles to create luxury-bag-shaped edible art.
+14. **Fish Skin 🎏 Get the Recipe on @gronda. Find the link in the bio. When a recipe calls for a** — @gronda https://www.instagram.com/reel/DEnTbabt4HI/
+   - 內容：A short-form cooking tutorial demonstrates how to turn discarded turbot fish skin into a crispy cracker by boiling, blending, spreading, drying, cutting, and frying it, presented as a zero-waste fine-dining technique.
+15. **Plenty of smoked salmon available! The shop is open this week on Thursday - Friday 10am - ** — @newberryssmokehouse https://www.instagram.com/reel/DDvAZQ2uXue/
+   - 內容：A worker at Newberry's Smokehouse uses an electric rotary slicer to trim thin strips from a large salmon fillet on a yellow cutting board, demonstrating the product while advertising shop hours.
+16. **Chimère homard / encornet À bientôt chez @maisonlameloise … 📹 @ilyafoodstories** — @ericpras_officiel https://www.instagram.com/reel/DDguhwCIJGY/
+   - 內容：A cinematic cooking demonstration by three-Michelin-starred chef Eric Pras showing the preparation of a stuffed squid with lobster, from trussing and searing to glazing, slicing, and plating.
+17. **#셰프 #욱셰프 #다이닝 #파인다이닝 #플레이팅 #양송이 #밀푀유 #chef #ukchef #dining #finedining #plating #mushroom ** — @ukchef_homedining https://www.instagram.com/reel/DDgQZdYTV0U/
+   - 內容：A UK-based chef demonstrates a meticulous fine-dining preparation of a mushroom mille-feuille using thinly sliced raw button mushrooms and corn gel, revealing the plated dish costs 12,000 KRW.
+18. **- Halibut & Butternut Squash - Recipe is now available on my gronda account! Don’t miss it** — @mile_pupovac https://www.instagram.com/reel/DCT5fB-N3tr/
+   - 內容：A professional chef demonstrates an artfully plated halibut dish encased in butternut squash puree, inviting followers to view the full recipe on his Gronda account.
+19. **밀가루로 생고기 만들기🥩 고급스러운 부위를 다양하게 썰어봤어요! 결국은 수제비가 됬지만,,** — @sibatable https://www.instagram.com/reel/DBDquslJmy8/
+   - 內容：A creator makes hyper-realistic fake wagyu beef slices from red and white flour dough colored with beet juice, then cooks them into a noodle soup.
+20. **نصائح مطبخ بسيطة لتسهيل وتحسين روتين الطبخ الخاص بك!** — @5minutecrafts.arabic https://www.instagram.com/reel/C-2QLmXp-ZG/
+   - 內容：A fast-paced Arabic-language compilation of practical kitchen life-hacks demonstrating cooking shortcuts like separating eggs, frying fish, handling meat, boiling potatoes in a net, and storing food, presented by 5-Minut
+21. **Making of stuff savoy cabbage & celery potatoes #potatoes #food #reel #howto #amazing #che** — @chefjasonhoward https://www.instagram.com/reel/C-FOZlRM4iw/
+   - 內容：A chef demonstrates a step-by-step technique for making stuffed fondant potatoes filled with sautéed onion, celery, and blanched savoy cabbage.
+22. **ENDIVIAS RELLENAS 🥬🥗 Después del exitazo que tuvo esta receta el año pasado, tenía que res** — @poesiadefogon https://www.instagram.com/reel/C8-A_Yes9ON/
+   - caption 有份量/溫度：¡Se prepara en 5 minutos y está delicioso! ¿Os animáis?；▪️200g de queso crema；▪️10ml de zumo de limón
+23. **Stuffed Lamb Loin (technique) In this video , you will discover an innovative technique fo** — @angelos_koligliatis https://www.instagram.com/reel/C9zsS8Zo6vm/
+   - 內容：A chef demonstrates an innovative no-cut stuffing technique for lamb loin with basil, sun-dried tomatoes, olives and pine nuts, cooks it sous-vide and pan-sears it, then plates the finished dish.
+24. **🦪The roe of the scallop, as it is commonly referred to as, is actually the reproductive or** — @foodmeetsscience https://www.instagram.com/reel/C8rjJMIIXv5/
+   - 內容：A hands-only cooking tutorial demonstrates how to cure and dehydrate scallop roe into a bottarga-like product, explaining that the coral-colored part is the scallop's reproductive organ.
+25. **“Signature Dish” Thinly Pounded Tuna over Foie Gras on a Toasted Baguette. A Real Classic ** — @simplistic_food https://www.instagram.com/reel/C8p1oeIsRqu/
+   - 內容：A professional chef demonstrates the preparation of Le Bernardin's signature thinly pounded tuna over foie gras on a toasted baguette, showcasing precise knife work and plating in a high-end kitchen setting.
+26. **"Signature Dish" Thinly Pounded Tuna over Foie Gras on a Toasted Baguette. A Real Classic ** — @culinaireinspiratie https://www.instagram.com/reel/C7mLHJLMLE1/
+   - 內容：A professional kitchen video demonstrates the preparation of Le Bernardin's signature thinly pounded tuna over foie gras on a toasted baguette, presented as fine-dining artistry.
+27. **‘Red Mullet’ - Some more beautiful Red Mullets on its way out the door. They really have a** — @flyingfish525 https://www.instagram.com/reel/C3pw_GzIhye/
+   - 內容：A branded social media reel from Flying Fish Seafoods shows a fishmonger skillfully filleting vibrant red mullet in a processing facility, highlighting product quality and craftsmanship.
+28. **非常非常好吃的香辣玉米粒🌽 喜歡點關注哦！ 謝謝🫶🏻 . . . . . . #美食 #美食推薦 #美食日記 #台灣美食 #food #吃貨 #料理 #料理記録 #料理教室#asm** — @qac1419 https://www.instagram.com/reel/C5Zkgc0S1fc/
+   - 內容：The post demonstrates how to make spicy, flavorful corn kernels in an ASMR‑style cooking video.
+29. **Jerusalem Artichoke Skin with Cashew & Hazelnut 🌱 Imagine peeling away the skin of a root ** — @gronda https://www.instagram.com/reel/C46Hc3CtKif/
+   - 內容：Chef Nicky transforms Jerusalem Artichoke skins into elegant vegan bite‑size vessels, highlighting inventive plant‑based cuisine.
+30. **🍋Connaissez-vous le Cédrat ? Plus gros que le citron, nous cuisinons cet agrume floral et ** — @restaurantmirazur https://www.instagram.com/reel/C3aZyziCgBP/
+   - 內容：A professional chef at Michelin-starred Restaurant Mirazur demonstrates an elaborate technique of stuffing a deboned pigeon with pistachio and candied cedrat, sewing it inside a hollowed cedrat fruit, roasting it with he
+31. **@_chefclub Created : @julian_elkjaer TURNED MUSHROOM . . . . Check out our other pages. FO** — @chefsexcellentplates https://www.instagram.com/reel/C3FBqEwNeok/
+   - 內容：The post demonstrates the intricate art of turning mushrooms, positioning it as a fading culinary skill while urging the community to revive and appreciate such techniques.
+32. **PORTAKALLI IHLAMUR🌱 Yediğimiz portakalın kabuğunu bu şekilde değerlendirebilirsiniz Aromal** — @tuba8erdem https://www.instagram.com/reel/C14J1FYNRnn/
+   - 內容：A Turkish home-cooking reel demonstrates how to make "Portakallı Ihlamur Çayı" by hollowing an orange, filling it with dried linden leaves, and using it as a natural infuser to brew tea.
+33. **The making of the mackerel with wasabi and apple dish by Søren Selin at 2-Michelin-starred** — @four_magazine https://www.instagram.com/reel/C2kVIeRrJF3/
+   - 內容：A high-production close-up video shows chef Søren Selin preparing a raw mackerel dish with wasabi, apple, and herb oil at Copenhagen's 2-Michelin-starred Restaurant AOC, emphasizing precise plating and fine-dining aesthe
+34. **@_chefclub 🤩 Masterclass . Let's get comment❓🔝Tag if you want your friend to see😱You can r** — @chefsexcellentplates https://www.instagram.com/reel/C0Ryqw5NQ_S/
+   - 內容：The post showcases a chef’s precise, visually satisfying chicken butchery as a masterclass to inspire and engage culinary enthusiasts.
+
+## 擺盤靈感（44）
+
+1. **New snack on the block. 👀 Watch as Chef Ollie gets to work on our lamb belly skewers, with** — @story_cellar https://www.instagram.com/reel/DeZnECDIT_g/
+   - 內容：A professional kitchen video where head chef Ollie at Story Cellar demonstrates making lamb belly skewers, highlighting zero-waste preparation, pan-frying, glazing, and plating with pickled walnut ketchup and wild garlic
+2. **summer menu 鮮魚のマリネと夏野菜 桃のソースと生ハム とうもろこしとカニのムースを添えて 旬の鮮魚を色鮮やかな夏野菜と合わせた一皿 甘くみずみずしい桃のソースに 生ハム** — @espr.kitchen https://www.instagram.com/reel/Db3I_41TArF/
+   - 內容：A professionally produced cooking reel demonstrates the step-by-step creation of a fine-dining summer dish featuring grilled corn rings filled with creamy corn-and-crab mousse, finished with elegant plating alongside mar
+3. **The white Meteor, lamb juice. Wow never seen something like this before 😎🆒 By Chef @aureli** — @culinaireinspiratie https://www.instagram.com/reel/DYEWuA8MzoX/
+   - 內容：A chef demonstrates the step-by-step creation of a fine-dining dish called 'The White Meteor, Lamb juice,' transforming starch dough and lamb gelatin into an airy, lacy fried garnish.
+4. **Goûter, rater, recommencer …. Puis regoûter jusqu’à trouver le bon goût ✨ @christianlesque** — @christianlesquer https://www.instagram.com/reel/DYCzpJgsC3C/
+   - 內容：A professional chef demonstrates meticulous preparation and plating of a refined fish dish in a high-end Paris kitchen, emphasizing craft and tasting.
+5. **My recipe for a waffle batter from a siphon! 🧇 Super crispy and fluffy and you can easily ** — @julescooking https://www.instagram.com/reel/DRz-tiogCRQ/
+   - 內容：A chef demonstrates making ultra-crispy siphon-dispensed waffles, showing the full process from mixing batter to plating as elegant savory bites with mushroom cream.
+6. **Un jour on ira peut-être sur mars ! 🪐 Alors faisons quelque chose de spécial ?! · Canapé, ** — @aurelienduvacher https://www.instagram.com/reel/DO6KG6kjIxH/
+   - 內容：Aurélien shares a visually striking, space‑themed snack and invites followers to request the recipe, blending culinary art with playful Mars aspirations.
+7. **🌟 Browse our webshop for culinary excellence or go custom. Trusted by over 200 Michelin-st** — @moldbrothers https://www.instagram.com/p/DDOvhwXs2cM/
+   - caption 無份量，做法要睇片，未補作。
+8. **Leeks ash oil 🛢️🛢️🛢️ . Save and use it ‼️ . Follow the steps yo@make this amazing and uniq** — @konstantinos_kvasilava https://www.instagram.com/reel/DN3qCLQ4jst/
+   - 內容：A chef demonstrates how to make leek ash oil by roasting leeks until charred, grinding them into powder, straining, and mixing with neutral oil to create a black culinary oil for plating.
+9. **This is fine dining at its best. Co-led by Chef Martin (@martinofner_) and Chef TC (@torai** — @leslie.koh https://www.instagram.com/reel/DJ1FCWARCMi/
+   - 內容：A cinematic promotional reel showcases Zén, a three-Michelin-starred Singapore restaurant led by Chef Martin, highlighting its Scandinavian-Japanese fusion dishes, precise plating, and high-end dining experience.
+10. **Phyllo tartlets are absolutely the easiest way you’ve got to achieve a super nice result w** — @andrea_mattasoglio https://www.instagram.com/reel/DJmY1DdM__H/
+   - caption 有份量/溫度：75g of milk；25g of honey or maple syrup；75g of flour；75g of oat flour；Mix the honey and the milk first, then all the other ingredients and turn them into a smooth and nice dough. Let it rest in your fridge for about 30 minutes, then use a pasta machine to make it super thin and bake them in your favourite mold at 150-160C for about 20-30 minutes or until golden brown. Once ready, dry them complete
+11. **How to make a black garlic crisp! 🧄 Find a full recipe on my @gronda profile “Jules Cookin** — @julescooking https://www.instagram.com/reel/DJVC4PRShvq/
+   - 內容：A chef demonstrates a high-end culinary technique to create a delicate black garlic-flavored crisp tube, assembling it into an elegant amuse-bouche with crab, gels, and cucumber flowers.
+12. **Steamed turbot with radish scales 🐟 👨‍🍳By: @nicolassintes ●All rights reserved to the resp** — @chefs_unity https://www.instagram.com/reel/DIns5tgN53p/
+   - 內容：A chef demonstrates an artistic fine-dining technique by creating translucent green radish-scale sheets and plating them with steamed turbot, showcasing meticulous food styling.
+13. **Le cochon de la Mosellerie parfumé au laurier, patates douces, chou rouge, jus de cochon é** — @restaurant_arbore.et.sens https://www.instagram.com/reel/DImAZNxi8dg/
+   - 內容：A professional chef meticulously plates a gourmet pork dish with artistic swirls of orange, dark, and green sauces, small glazed carrots, and edible flowers in a high-end kitchen setting.
+14. **L’Œuf en Gelée – remis au goût du jour à Ma Cuisine • Singapore pour ce menu de printemps,** — @mathieuescoffier https://www.instagram.com/p/DH3FWUeS02P/
+   - 內容：A professional photograph showcases a refined spring dish, L'Œuf en Gelée, presented as an elegant aspic with layered ingredients on fine china, highlighting modern French fine dining.
+15. **🔸YEMA RELLENA🔸 Un truco que aprendí en uno de los mejores restaurantes del mundo. Yo he he** — @jozichef https://www.instagram.com/reel/DHit80oslo8/
+   - caption 有份量/溫度：📍Para los champis, he preparado un aceite con sal, ajo en polvo y perejil seco. Y los he horneado 10 minutos a 180°.
+16. **Homard bleu, morille farcie, pois « très » gourmand , jus au vin jaune …** — @olivierchaignon https://www.instagram.com/p/DG9r8EfzV7Q/
+   - 內容：A professionally photographed fine-dining plate featuring blue lobster, stuffed morel, peas, and wine-yellow sauce, presented as an elegant culinary artwork by a chef.
+17. **Its compact size belies its culinary potential, offering both delicate texture and an inte** — @foodmeetsscience https://www.instagram.com/reel/DFxJ1vsI3KD/
+   - 內容：A professional chef demonstrates a precise fine-dining preparation of quail, stuffing the breast with its own leg meat and mushrooms, searing it, glazing it, and plating it elegantly, showcasing refined culinary techniqu
+18. **Do you know glycerin ? . . . . . #food #oliveoil #marseille #gastronomy #guidemichelin #ga** — @nicolassintes https://www.instagram.com/reel/DEzG4LIoUuE/
+   - 內容：The post showcases a sophisticated herb‑oil preparation that incorporates glycerin to extend shelf life, inviting the community to discuss its function and request the full recipe.
+19. **A canapé featured across all three of our global restaurants (in different forms): blini, ** — @restaurantfzn https://www.instagram.com/p/DEmkBaMBFFF/
+   - 內容：A three-image carousel presents an elegant fine-dining canapé—blini with citrus-cured Shima-Aji, pomelo, jalapeño and edible flowers—on a sculptural black pedestal plate, highlighting FZN's global restaurant identity.
+20. **🦌🥕🥦🍠 ezo-venison / seasonal vegetables 蝦夷鹿/季節野菜 @chef.nao Beautiful venison from Hokkaido ** — @restaurant_julia https://www.instagram.com/p/DDtLhB0zWnn/
+   - 內容：A four-image carousel showcases a fine-dining venison chop with colorful vegetable purees from Restaurant Julia in Tokyo, presented as artistic food photography alongside a bottle and glass of Japanese red wine.
+21. **Famous recipe of foie gras frozen powder made in Pacojet. Recipe in the video. By 👨🏻‍🍳 @va** — @culinaireinspiratie https://www.instagram.com/reel/DDHAOXIs_op/
+   - 內容：A professional chef demonstrates step-by-step how to make the famous frozen foie gras powder using a Pacojet, tracing its origin to El Bulli in the early 2000s.
+22. **@platingartmedia Smoked eel & foie gras terrine of Chef Michel van der Kroft at 2 Michelin** — @el_chingon_07 https://www.instagram.com/reel/DC-OzlUo3bW/
+   - 內容：A chef demonstrates preparing and plating a Michelin-star smoked eel and foie gras terrine in a professional kitchen, explaining its history and components.
+23. **Mallar duck/Foie gras/Green cabbage 👨‍🍳By: @greggarimbay ●All rights reserved to the respe** — @chefs_unity https://www.instagram.com/reel/DCv32qrIu3t/
+   - 內容：A professional chef demonstrates the meticulous preparation of an elaborate en croute dish featuring mallard duck, foie gras, and green cabbage, showcasing fine-dining technique from raw ingredients to plated service.
+24. **Crispy scallops in puffed black tapioca , kizami wasabi sauce , pickled apple in yuzu juic** — @alexthiebaut https://www.instagram.com/reel/DCWTjADIC9n/
+   - 內容：A chef demonstrates a fine-dining preparation of a single scallop coated in starch and puffed black tapioca, deep-fried, and plated with puree, pickled apple, herb oil, and edible flowers.
+25. **Plate Flor Mistica by Chef Martha Ortiz✨ Chef Martha Ortiz @lamarthaortiz draws inspiratio** — @katewithplate https://www.instagram.com/p/DCJOpPyCB0s/
+   - 內容：A five-slide carousel showcases professionally photographed fine-dining dishes plated on Vista Alegre's wavy 'Flor Mistica' plate, highlighting Chef Martha Ortiz's colorful, artistic presentations as promotional content 
+26. **Twirling your fork around this: Tagliolini pasta with pippies alla mugnaia topped with tro** — @ormeggio https://www.instagram.com/reel/DCIQpENIbp5/
+   - 內容：A chef at Sydney's Ormeggio restaurant demonstrates fine-dining plating by twirling tagliolini pasta into a neat mound and topping it with creamy sauce, trout roe, oscietra caviar, and crispy seaweed.
+27. **Crafted for banquet pass around menu 1. Wagyu Bresaola Stuffed with Ricotta Cheese, Rocket** — @chef.christianbuenrostro https://www.instagram.com/p/DCBZRAazm44/
+   - 內容：A five-slide Instagram carousel by executive chef Christian Buenrostro showcases four meticulously plated gourmet canapés for a banquet menu, presented as high-end food photography with no policy-violating content.
+28. **That is a Classic ! And for a good reason, but once again reinvented …Our #croquemonsieur ** — @chefgregoireberger https://www.instagram.com/reel/C_uSSYwyoEC/
+   - 內容：A Michelin-starred chef demonstrates the precise pan-searing of small golden cubes and reveals the finished dish—a luxurious, reinvented croque monsieur plated on a clock face with truffle shavings.
+29. **Let’s make a delicious Porcini Mushroom Beignet 🌳🍄‍🟫 New @gronda video is 🆙 . . #chef #che** — @pedevilla.thomas https://www.instagram.com/reel/C-2sMOKskq0/
+   - caption 無份量，做法要睇片，未補作。
+30. **Brazilian Coxinha’s my way! 🇧🇷 A delicious traditional chicken bite with a little fine din** — @julescooking https://www.instagram.com/reel/C5q3W2poHHA/
+   - 內容：Jules transforms a classic Brazilian coxinha into a refined, visually striking dish, inviting both culinary admiration and cultural conversation.
+31. **Scallop with Yunnan Morel Farce, local farmed peas & beans, karachi sauce and malt. By Exe** — @culinaireinspiratie https://www.instagram.com/reel/C8_kFskszlu/
+   - 內容：The post presents an artfully plated scallop dish, emphasizing fine‑dining craftsmanship and cinematic presentation.
+32. **Let’s make a delicious “Langoustine - Watermelon Gazpacho - Caviar “ dish. 🦞🍉🐟 I’ve used m** — @pedevilla.thomas https://www.instagram.com/reel/C87J3fytInI/
+   - 內容：A professional chef demonstrates the step-by-step preparation and artistic plating of a high-end summer dish combining grilled langoustine, grilled watermelon, watermelon gazpacho, and caviar.
+33. **Awesome Plating Technique. New things are always nice. Love it 😍 By @mchefuz 🎥 By @mchefuz** — @culinaireinspiratie https://www.instagram.com/reel/C86S7zzMcFO/
+   - 內容：A chef demonstrates a decorative plating technique by dragging a string coated in purple sauce across white plates to create flower-like patterns, presented as culinary inspiration with upbeat background music.
+34. **... cucumber, egg su view, radish, smoked salmon ... spring ... 🥒🥚🐟 ............ 📸 🔪 By @s** — @salov_maxim https://www.instagram.com/p/CAa3cH0p9_r/
+   - 內容：An artfully plated gourmet dish featuring smoked salmon roses, cucumber ribbons, a poached egg with runny yolk, edible flowers, and sauce dots arranged in a floral spring design on a white plate.
+35. **What in the Harry Potter?? 🪄🔮😱 The On Fire cocktail w/ bourbon, tahini, sweet potato, smok** — @theartofplating https://www.instagram.com/reel/C5Q_LydJnd2/
+   - 內容：A bartender at Paradiso Barcelona demonstrates the theatrical 'On Fire' cocktail, using a laser to ignite gas inside a glass globe filled with flowers, creating a smoky effect before pouring the drink.
+36. **Avete mai provato il pesce spinarolo?🐟 Ecco una ricetta gustosa e creativa per portare in ** — @cucchiaioit https://www.instagram.com/reel/C5JX9LjyYyv/
+   - caption 有份量/溫度：150g di spinaci；100g di lattuga romana；150g di mandorle；200g di latte；Pulite lo spinarolo e appoggiatelo su una base di lattuga romana. Avvolgete stringendo forte la lattuga e cuocete in padella lo spinarolo su una base di carta forno, a fuoco lento, coprendo con un coperchio per circa 6-8 minuti.
+37. **Leek and Soy Umami Sauce Ingredients: Leek 130g Extravirgin Olive Oil 30g Water 150g Soy S** — @andrea_mattasoglio https://www.instagram.com/reel/C4VvHCMoN49/
+   - caption 有份量/溫度：Leek 130g；Extravirgin Olive Oil 30g；Water 150g；Soy Sauce 35g；Fresh cream 100g；Cut the leeks in half, then cut them finely again. Heat the extra virgin olive oil. Fry leeks for a couple minutes, then add the water and let it cook until reduced by half. Only then, add the soy sauce and fresh cream. Let them cook for another 10 minutes. Blend everything and pass the sauce through a sieve. Complete th
+38. **@qistohtheone POULTRY TERRINE WITH SAFFRON IN ASPI . . .. Check out our other pages. FOLLO** — @chefsexcellentplates https://www.instagram.com/reel/C35rgZtN98H/
+   - 內容：A chef demonstrates how to make a classic poultry terrine in aspic with saffron, showing the full process from deboning chicken thighs and preparing multicolored carrots and fennel to building layers in a loaf pan, chill
+39. **Cabbage Terrine 🥬 Get the recipe of Chef Martin Schreiner exclusively on the Ground app. L** — @gronda https://www.instagram.com/reel/C3LnQW8tyPi/
+   - caption 無份量，做法要睇片，未補作。
+40. **Lobster and cod stuffed with basil chives aroma, lobster bisque base . . By 👨🏻‍🍳 @chefrass** — @chef.style https://www.instagram.com/reel/C3IAwpOLrFM/
+   - 內容：A chef demonstrates a meticulous fine-dining preparation of lobster and cod stuffed with herb paste, wrapped in cucumber and carrot, and artistically plated with multiple sauces.
+41. **Butter chicken 🐔 🧈 x @pastadesigns by @david_rivillo - @chefstalk loves you #chefstalk** — @chefstalk https://www.instagram.com/reel/C3GeLVhs1Lb/
+   - 內容：A short food video showcases an artistic plating of butter chicken topped with a vibrant, marbled pasta sheet, highlighting chef David Rivillo's creative pasta design for ChefsTalk.
+42. **Creator of the year! 🏆 This week I received the @gronda creator of the year award! It is a** — @julescooking https://www.instagram.com/p/C2zlqjbIvHp/
+   - 內容：A cooking creator celebrates winning the Gronda Creator of the Year 2024 award by sharing a polished carousel demonstrating four refined recipes — green cucumber-tomato sauce, stuffed brioche French toast, layered vegeta
+43. **Fish Bone Noodles 🐟 🦴 🍜 Full recipe 👉🏼 @mrniland . . . . . . #cheflife #chefslife #chefsin** — @chefsocialuk https://www.instagram.com/reel/C2sDvo9ISpn/
+   - 內容：Chef Social shares a polished fish‑bone noodle recipe and points followers to the full instructions by @mrniland, reinforcing their role as a culinary connector.
+44. **🥙Pan-Seared Strip Steaks / Roasted Beetroot / Beetroot and Cheese Pureed / Caramelized Sha** — @culinary_agency_usa https://www.instagram.com/reel/CvpSgcmqCOf/
+   - 內容：A chef meticulously plates pan-seared strip steaks with artistic red beetroot sauce designs, creating a refined fine-dining presentation.
+
+## 有趣（17）
+
+1. **別說貓咪有味道，是你沒給它清理而已 #貓 #貓貓 #貓貓日常 #貓貓日記 #貓奴日常 #貓奴視角 #貓主子 #貓星人 #貓奴生活 #香港貓貓 #貓奴 #貓咪日常 #養貓 #貓之日常** — @geike1207 https://www.instagram.com/reel/DR9SbY8EkFL/
+   - 內容：Regularly expressing a cat's anal glands prevents odor and health problems, and it can be taught with a light‑hearted, step‑by‑step approach.
+2. **Mandarin & seabuckthorn #fresh #dessert #fruit #mandarin #seabuckthorn #sorbet #freshfruit** — @restaurant_aoc https://www.instagram.com/reel/DQKFvohjIGy/
+   - 內容：A chef meticulously assembles a fine-dining dessert by filling a hollowed green mandarin peel with orange sorbet, diced fruit, sauces, and garnishes, presenting it as an edible artwork.
+3. **🍄‍🟫旋轉香菇🍄‍🟫 我居然被脆友封為 「🍄‍🟫旋轉香菇王🍄‍🟫」 哈哈😂 其實蠻有趣的** — @kevinamai https://www.instagram.com/reel/DH3HoCQSpqv/
+   - 內容：A close-up hands-only video demonstrates carving a six-pointed star into a shiitake mushroom cap by rotating and slicing, presented as a fun, easy culinary trick.
+4. **check check check? 🎤 another subpar quality checkerboard video for you all - still got Val** — @shopstellaandsage https://www.instagram.com/reel/DH8mPEmuozn/
+   - 內容：A close-up hands-only video shows a creator slicing layered polymer clay designed to look like marbled meat and cheese into a checkerboard pattern for handmade jewelry, presented as a satisfying craft process.
+5. **那么粗的虾线哇！** — @oh_i_see_lah https://www.instagram.com/reel/DGkxX_hgj0g/
+   - 內容：The post showcases the mud lobster’s unusually thick tail, prompting a mix of shock, disgust, and dark‑humor reactions.
+6. **貓爪冷知識 #鏟屎官 #貓奴 #貓咪知識 #新手養貓 #貓咪行為** — @hung19810710 https://www.instagram.com/reel/DGAHv3EvBYQ/
+   - 內容：A Chinese-language educational short presents six 'cold knowledge' facts about cat paws—declawing equals amputation, toe counts, paw-pad personality types, left-pawed males vs right-pawed females, the 'paw-on-top' rule, 
+7. **海裡有隻小綿羊～🐑 臉上還畫腮紅！可愛到犯規😳😳😳 攝影師快follow她👉🏻 @lynn_wu38 #更多世界奇聞請點IG首頁連結👆 —————————— 🌞歡迎追蹤我們的IG➡** — @teeprnews https://www.instagram.com/p/DFxQGWevhFf/
+   - 內容：A five-slide Instagram carousel educates viewers about the leaf sheep sea slug (Costasiella kuroshimae), highlighting its cute appearance, ability to photosynthesize, and why it is nicknamed the 'underwater little sheep.
+8. **The invisible needle method, which is commonly used to change clothes at ordinary times, l** — @mw10.01 https://www.instagram.com/reel/DDU2ZNlyhUY/
+   - 內容：A short-form tutorial demonstrates an invisible chain-stitch sewing technique using a tomato as a practice surface, with Mandarin narration explaining the steps.
+9. **#首頁點擊facebook有購買網址⚠️ 6 小型鱼缸过滤器三合一体增氧净水循环专用鱼马桶免换水鱼便分离器 【抢购地址】https://m.tb.cn/h.gtYKkbi** — @senhai3c https://www.instagram.com/reel/DApVu-sqe4H/
+   - 內容：The post promotes a 3‑in‑1 aquarium filter, claiming it replaces multiple separate devices and therefore saves the buyer a significant amount of money.
+10. **How? 🍊🔪🕯️ Follow us to see more @videoistman Daha fazlası için bizi takip edin @videoistma** — @videoistman https://www.instagram.com/reel/DB6VwliolCj/
+   - 內容：A quick, calming tutorial showing how to turn a clementine into a glowing bunny lamp, encouraging viewers to follow for more similar DIY content.
+11. **ぽよんと跳ねる生卵の作り方🥚 ⁡ ⁡ これは極秘事項なんだけどね、実は... ⁡ ぽよぽよ跳ねる生卵は、お酢につけるだけでできちゃうの！ ⁡ 夏休みの自由研究にもおすすめなんだけど** — @tastemade_japan https://www.instagram.com/reel/C-kNPR7hHqv/
+   - 內容：A simple vinegar soak transforms a raw egg into a bouncy, picklable treat, showcased with a playful meme soundtrack.
+12. **👈 For more. ..👆 #mechanical #civilengineering #machinery #heavyequipment #mechanic #engine** — @aioverviews https://www.instagram.com/reel/C-X7pRfvvZh/
+   - 內容：The post demonstrates how a traditional manual rice‑puffing device transforms plain grains into a dramatic, satisfying snack.
+13. **absolutely 🤣 credit: @_.nivik** — @dudu_bubu_2023 https://www.instagram.com/reel/C5m8nZeobW-/
+   - 內容：The post humorously contrasts a couple’s cool public façade with their affectionate private moments using cute animated bears.
+14. **ये है जादुई पानी 🌊 #reels #trending #trend #viral** — @factsdastan_official https://www.instagram.com/reel/C3SoSyApXdE/
+   - 內容：A Hindi-language science-reel demonstrating "hot ice" (sodium acetate crystallization, called Garam Barf) where water instantly freezes on contact with fingers/hand, presented as a magic-trick tutorial.
+15. **Handmade mushroom light using recycled materials #handmadewithlove #handmadegifts #handmad** — @craftsarthub https://www.instagram.com/reel/C19jJzrp_TQ/
+   - 內容：The creator demonstrates how to build a glowing mushroom nightlight from inexpensive, recycled supplies, turning simple craft materials into a charming home‑decor piece.
+16. **#みかんアート #コダック 年末年始、みかんアートにハマりすぎて、食べる度に色々作って撮りためてたの。 いつも作ったらすぐ食べちゃうから、数枚しか撮ってなくて、綺麗に撮れてないのは** — @tomochu15 https://www.instagram.com/p/C1yRCNQSlWu/
+   - 內容：A photograph shows a creatively peeled mandarin orange sculpted into Pokémon's Psyduck (Koduck), shared by a Japanese home-cooking creator as part of a New Year's fruit-art hobby.
+17. **😲😲😲** — @kiran.craft.and.creations https://www.instagram.com/reel/C1xWQXKIkqI/
+   - 內容：A detailed gourd pyrography craft is showcased, amplified by high‑energy music to create an oddly satisfying visual experience.
